@@ -5356,64 +5356,65 @@
   "china": {
     "slug": "china",
     "name": "China",
-    "category": "world-landmarks",
+    "category": "street-view-and-discovery",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
     "focusKeywords": [
-      "China",
-      "China geography",
-      "China world exploration",
-      "China field dispatches",
-      "Atlas China"
+      "china geography",
+      "guangxi",
+      "chinese borders",
+      "historic gates"
     ],
-    "updatedAt": "2026-09-20T23:48:59.396Z",
+    "updatedAt": "2026-11-28T17:21:30.742Z",
     "en": {
-      "title": "China — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under China.",
-      "intro": "Welcome to the China thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+      "title": "China Geography and Frontier Landmarks | GeoTrivia Atlas",
+      "description": "Discover China's vast geography, historic frontier gates, and overland trade corridors on GeoTrivia Atlas.",
+      "intro": "Spanning continental mountain ranges, river basins, and southern karst passes, China's frontiers preserve millennia of imperial strategy and trade."
     },
     "es": {
-      "title": "China — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo China.",
-      "intro": "Bienvenido al archivo temático de China en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+      "title": "Geografía de China y Fronteras Históricas | GeoTrivia Atlas",
+      "description": "Descubra la vasta geografía de China, sus puertas fronterizas históricas y corredores comerciales en GeoTrivia Atlas.",
+      "intro": "Extendida por cordilleras continentales y pasos kársticos del sur, China conserva milenios de historia fronteriza y rutas comerciales."
     },
     "fr": {
-      "title": "China — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous China.",
-      "intro": "Bienvenue dans le dossier thématique China du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+      "title": "Chine : Géographie et Portes Frontalières | GeoTrivia Atlas",
+      "description": "Découvrez la vaste géographie de la Chine, ses portes frontalières historiques et ses corridors terrestres sur GeoTrivia Atlas.",
+      "intro": "Entre chaînes montagneuses et cols karstiques du Sud, les frontières de la Chine préservent des millénaires d'histoire impériale et marchande."
     },
     "de": {
-      "title": "China — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu China.",
-      "intro": "Willkommen im Themenarchiv zu China im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+      "title": "China: Geografie und Historische Grenzen | GeoTrivia Atlas",
+      "description": "Entdecken Sie Chinas vielfältige Geografie, historische Grenztore und Karstlandschaften im GeoTrivia Atlas.",
+      "intro": "China erstreckt sich über gewaltige Landschaftszonen von Hochgebirgen bis zu südlichen Karstkorridoren voller historischer Grenzfestungen."
     },
     "pt": {
-      "title": "China — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em China.",
-      "intro": "Bem-vindo ao arquivo temático de China no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+      "title": "China: Geografia e Fronteiras Históricas | GeoTrivia Atlas",
+      "description": "Descubra a vasta geografia da China, seus portões fronteiriços históricos e corredores terrestres no GeoTrivia Atlas.",
+      "intro": "Abrangendo grandes cordilheiras e passagens cársticas ao sul, a China preserva milênios de história imperial e rotas comerciais."
     },
     "it": {
-      "title": "China — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a China.",
-      "intro": "Benvenuto nell'archivio tematico di China su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+      "title": "Cina: Geografia e Confini Storici | GeoTrivia Atlas",
+      "description": "Scopri la vasta geografia della Cina, le sue porte di confine storiche e i corridoi terrestri su GeoTrivia Atlas.",
+      "intro": "Estesa tra grandi catene montuose e valichi carsici meridionali, la Cina custodisce millenni di strategia di frontiera e scambi."
     },
     "nl": {
-      "title": "China — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over China.",
-      "intro": "Welkom in het thematische archief over China in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+      "title": "China: Geografie en Grensmonumenten | GeoTrivia Atlas",
+      "description": "Ontdek de uitgestrekte geografie van China, historische grenspoorten en handelsroutes in de GeoTrivia Atlas.",
+      "intro": "Van continentale bergketens tot zuidelijke karstpassen bewaren de grenzen van China millennia aan keizerlijke strategie en handel."
     },
     "sv": {
-      "title": "China — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om China.",
-      "intro": "Välkommen till temaarkivet för China i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+      "title": "Kinas Geografi och Gränslandmärken | GeoTrivia Atlas",
+      "description": "Upptäck Kinas vidsträckta geografi, historiska gränsportar och landkorridorer på GeoTrivia Atlas.",
+      "intro": "Kinas gränstrakter spänner från höga bergskedjor till södra karstpass och rymmer årtusenden av strategisk historia och handel."
     },
     "tr": {
-      "title": "China — Coğrafi Arşiv ve Saha Raporları",
-      "description": "China kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas China tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+      "title": "Çin Coğrafyası ve Sınır Yapıları | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta Çin'in geniş coğrafyasını, tarihi sınır kapılarını ve kara ticaret koridorlarını keşfedin.",
+      "intro": "Kıtasal dağ sıralarından güneydeki karstik geçitlere uzanan Çin, binlerce yıllık sınır stratejisi ve ticaret mirasını korur."
     },
     "ar": {
-      "title": "China — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت China في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع China ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+      "title": "الصين: الجغرافيا والحدود التاريخية | أطلس جيو تريفيا",
+      "description": "استكشف جغرافيا الصين وحدودها التاريخية وممراتها الجبلية ومعالمها الحضارية عبر أطلس جيو تريفيا.",
+      "intro": "تمتد الصين عبر تضاريس شاسعة من القمم الجليدية إلى التلال الكارستية الجنوبية، حاملةً إرثاً من البوابات الحدودية والطرق الإمبراطورية."
     }
   },
   "cantonese-cuisine": {
@@ -19609,7 +19610,7 @@
       "remote roads",
       "historic routes"
     ],
-    "updatedAt": "2026-11-20T18:04:12.114Z",
+    "updatedAt": "2026-11-28T17:21:27.426Z",
     "en": {
       "title": "Street View & Discovery: Remote Routes and Landmarks | GeoTrivia Atlas",
       "description": "Explore remote roads, historic mountain passes, and overlooked geographic landmarks on GeoTrivia Atlas.",
@@ -23648,6 +23649,324 @@
       "title": "performance-art — الأرشيف الجغرافي والتقارير الاستكشافية",
       "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت performance-art في أطلس جيو تريفيا.",
       "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع performance-art ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+    }
+  },
+  "vietnam": {
+    "slug": "vietnam",
+    "name": "Vietnam",
+    "category": "street-view-and-discovery",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
+    "focusKeywords": [
+      "vietnam geography",
+      "lang son",
+      "southeast asia borders",
+      "vietnamese history"
+    ],
+    "updatedAt": "2026-11-28T17:21:34.589Z",
+    "en": {
+      "title": "Vietnam Geography and Historic Crossings | GeoTrivia Atlas",
+      "description": "Explore Vietnam's geography, northern limestone passes, coastal highways, and frontier history on GeoTrivia Atlas.",
+      "intro": "Stretching along the eastern edge of mainland Southeast Asia, Vietnam links rugged northern border passes with sweeping coastal deltas."
+    },
+    "es": {
+      "title": "Geografía de Vietnam y Pasos Históricos | GeoTrivia Atlas",
+      "description": "Explore la geografía de Vietnam, sus pasos calizos del norte e historia fronteriza en GeoTrivia Atlas.",
+      "intro": "Extendida por el borde oriental de Indochina, Vietnam enlaza abruptos pasos fronterizos del norte con extensos deltas costeros."
+    },
+    "fr": {
+      "title": "Vietnam : Géographie et Passages Historiques | GeoTrivia Atlas",
+      "description": "Explorez la géographie du Vietnam, ses cols calcaires du Nord et son histoire frontalière sur GeoTrivia Atlas.",
+      "intro": "Étiré le long de la péninsule indochinoise, le Vietnam relie les cols montagneux du Nord aux vastes deltas côtiers du Sud."
+    },
+    "de": {
+      "title": "Vietnam: Geografie und Grenzgeschichte | GeoTrivia Atlas",
+      "description": "Entdecken Sie Vietnams Geografie, nördliche Gebirgspässe und historische Grenzwege im GeoTrivia Atlas.",
+      "intro": "Vietnam erstreckt sich entlang der östlichen Indochina-Halbinsel von den Karstpässen im Norden bis zum Mekong-Delta im Süden."
+    },
+    "pt": {
+      "title": "Vietnã: Geografia e Travessias Históricas | GeoTrivia Atlas",
+      "description": "Explore a geografia do Vietnã, suas passagens calcárias ao norte e história fronteiriça no GeoTrivia Atlas.",
+      "intro": "Estendendo-se pela borda oriental da Indochina, o Vietnã liga passagens montanhosas ao norte a extensos deltas costeiros ao sul."
+    },
+    "it": {
+      "title": "Vietnam: Geografia e Valichi Storici | GeoTrivia Atlas",
+      "description": "Esplora la geografia del Vietnam, i valichi calcarei settentrionali e la storia dei confini su GeoTrivia Atlas.",
+      "intro": "Esteso lungo il margine orientale dell'Indocina, il Vietnam collega aspri valichi montani settentrionali ad ampi delta costieri."
+    },
+    "nl": {
+      "title": "Vietnam: Geografie en Grensroutes | GeoTrivia Atlas",
+      "description": "Ontdek de geografie van Vietnam, noordelijke kalksteenpassen en grensgeschiedenis in de GeoTrivia Atlas.",
+      "intro": "Vietnam strekt zich uit langs de oostkust van Indochina en verbindt ruige noordelijke bergpassen met vruchtbare zuidelijke delta's."
+    },
+    "sv": {
+      "title": "Vietnams Geografi och Gränshistoria | GeoTrivia Atlas",
+      "description": "Utforska Vietnams geografi, norra kalkstenspass och gränshistoria på GeoTrivia Atlas.",
+      "intro": "Vietnam sträcker sig längs Indokinas östra kust och förenar karga nordliga gränspass med vidsträckta deltan i söder."
+    },
+    "tr": {
+      "title": "Vietnam Coğrafyası ve Tarihi Geçişler | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta Vietnam'ın coğrafyasını, kuzeydeki kireçtaşı geçitlerini ve sınır tarihini keşfedin.",
+      "intro": "Çinhindi'nin doğu kıyısı boyunca uzanan Vietnam, kuzeydeki sarp sınır geçitlerini güneydeki geniş kıyı deltalarına bağlar."
+    },
+    "ar": {
+      "title": "فيتنام: الجغرافيا والمعابر التاريخية | أطلس جيو تريفيا",
+      "description": "استكشف جغرافيا فيتنام ومعابرها الشمالية وسواحلها الممتدة وتاريخها العريق عبر أطلس جيو تريفيا.",
+      "intro": "تمتد فيتنام على طول الساحل الشرقي لشبه جزيرة الهند الصينية من الممرات الجبلية الشمالية إلى دلتا الميكونغ في الجنوب."
+    }
+  },
+  "border-crossings": {
+    "slug": "border-crossings",
+    "name": "Border Crossings",
+    "category": "street-view-and-discovery",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
+    "focusKeywords": [
+      "border crossings",
+      "international checkpoints",
+      "customs gates",
+      "frontier geography"
+    ],
+    "updatedAt": "2026-11-28T17:21:35.422Z",
+    "en": {
+      "title": "Border Crossings and Frontier Checkpoints | GeoTrivia Atlas",
+      "description": "Explore international border crossings, historic frontier checkpoints, and unusual customs corridors worldwide on GeoTrivia Atlas.",
+      "intro": "Border crossings mark the exact thresholds where national jurisdictions, overland highways, and centuries of boundary treaties intersect."
+    },
+    "es": {
+      "title": "Cruces Fronterizos y Puestos Históricos | GeoTrivia Atlas",
+      "description": "Explore cruces fronterizos internacionales, puestos históricos y corredores aduaneros singulares en GeoTrivia Atlas.",
+      "intro": "Los cruces fronterizos señalan los umbrales exactos donde convergen jurisdicciones nacionales, carreteras y tratados históricos."
+    },
+    "fr": {
+      "title": "Postes-Frontières et Passages Internationaux | GeoTrivia Atlas",
+      "description": "Explorez les postes-frontières internationaux, passages historiques et corridors douaniers singuliers sur GeoTrivia Atlas.",
+      "intro": "Les postes-frontières marquent les seuils précis où convergent juridictions nationales, grands axes terrestres et traités historiques."
+    },
+    "de": {
+      "title": "Grenzübergänge und Kontrollpunkte | GeoTrivia Atlas",
+      "description": "Entdecken Sie internationale Grenzübergänge, historische Kontrollpunkte und kuriose Grenzverläufe im GeoTrivia Atlas.",
+      "intro": "Grenzübergänge markieren jene geografischen Nadelöhre, an denen Staaten, Handelsrouten und historische Verträge aufeinandertreffen."
+    },
+    "pt": {
+      "title": "Travessias de Fronteira e Postos Históricos | GeoTrivia Atlas",
+      "description": "Explore travessias fronteiriças internacionais, postos históricos e corredores aduaneiros singulares no GeoTrivia Atlas.",
+      "intro": "As travessias de fronteira marcam os pontos exatos onde jurisdições nacionais, rodovias e tratados históricos se cruzam."
+    },
+    "it": {
+      "title": "Valichi di Frontiera e Confini Internazionali | GeoTrivia Atlas",
+      "description": "Esplora valichi di frontiera internazionali, posti di blocco storici e corridoi doganali insoliti su GeoTrivia Atlas.",
+      "intro": "I valichi di frontiera segnano i punti esatti in cui si incontrano giurisdizioni nazionali, grandi arterie terrestri e trattati storici."
+    },
+    "nl": {
+      "title": "Grensovergangen en Controleposten | GeoTrivia Atlas",
+      "description": "Ontdek internationale grensovergangen, historische controleposten en opmerkelijke douanecorridors in de GeoTrivia Atlas.",
+      "intro": "Grensovergangen markeren de exacte drempels waar nationale rechtsgebieden, doorgaande wegen en grensverdragen samenkomen."
+    },
+    "sv": {
+      "title": "Gränsövergångar och Kontrollstationer | GeoTrivia Atlas",
+      "description": "Utforska internationella gränsövergångar, historiska kontrollstationer och ovanliga tullkorridorer på GeoTrivia Atlas.",
+      "intro": "Gränsövergångar markerar de exakta trösklar där nationella jurisdiktioner, landsvägar och gränsfördrag möts."
+    },
+    "tr": {
+      "title": "Sınır Kapıları ve Kontrol Noktaları | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta uluslararası sınır kapılarını, tarihi kontrol noktalarını ve ilginç gümrük koridorlarını keşfedin.",
+      "intro": "Sınır kapıları; ulusal yetki alanlarının, kara yollarının ve tarihi sınır antlaşmalarının kesiştiği kritik eşikleri gösterir."
+    },
+    "ar": {
+      "title": "المعابر الحدودية ونقاط التفتيش الدولية | أطلس جيو تريفيا",
+      "description": "استكشف المعابر الحدودية الدولية ونقاط التفتيش الفريدة والحدود الغريبة حول العالم عبر أطلس جيو تريفيا.",
+      "intro": "تسلط المعابر الحدودية الضوء على البوابات الجغرافية والسياسية حيث تلتقي الدول وتتبادل التجارة وتظهر مفارقات الترسيم."
+    }
+  },
+  "historic-routes": {
+    "slug": "historic-routes",
+    "name": "Historic Routes",
+    "category": "street-view-and-discovery",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
+    "focusKeywords": [
+      "historic routes",
+      "ancient highways",
+      "overland corridors",
+      "trade roads"
+    ],
+    "updatedAt": "2026-11-28T17:21:35.757Z",
+    "en": {
+      "title": "Historic Routes and Overland Corridors | GeoTrivia Atlas",
+      "description": "Discover historic overland routes, ancient imperial highways, and enduring trade corridors across continents on GeoTrivia Atlas.",
+      "intro": "Historic routes trace ancient caravan tracks, imperial post roads, and strategic passes that still anchor modern highways and railways."
+    },
+    "es": {
+      "title": "Rutas Históricas y Corredores Terrestres | GeoTrivia Atlas",
+      "description": "Descubra rutas terrestres históricas, calzadas imperiales y antiguos corredores comerciales en GeoTrivia Atlas.",
+      "intro": "Las rutas históricas siguen antiguos caminos de caravanas, vías imperiales y pasos estratégicos que aún sostienen carreteras modernas."
+    },
+    "fr": {
+      "title": "Routes Historiques et Corridors Terrestres | GeoTrivia Atlas",
+      "description": "Découvrez les routes terrestres historiques, anciennes voies impériales et corridors marchands sur GeoTrivia Atlas.",
+      "intro": "Les routes historiques retracent d'anciennes pistes caravanières, voies impériales et cols stratégiques devenus des axes modernes."
+    },
+    "de": {
+      "title": "Historische Routen und Handelswege | GeoTrivia Atlas",
+      "description": "Entdecken Sie historische Handelsrouten, alte Reichsstraßen und bedeutende Überlandkorridore im GeoTrivia Atlas.",
+      "intro": "Historische Routen verfolgen alte Karawanenwege, Militärstraßen und Kaiserpfade, die bis heute als Verkehrsadern fortleben."
+    },
+    "pt": {
+      "title": "Rotas Históricas e Corredores Terrestres | GeoTrivia Atlas",
+      "description": "Descubra rotas terrestres históricas, antigas estradas imperiais e corredores comerciais no GeoTrivia Atlas.",
+      "intro": "As rotas históricas acompanham antigos caminhos de caravanas, estradas imperiais e passagens estratégicas que ainda sustentam rodovias modernas."
+    },
+    "it": {
+      "title": "Rotte Storiche e Corridoi Terrestri | GeoTrivia Atlas",
+      "description": "Scopri rotte terrestri storiche, antiche vie imperiali e corridoi commerciali attraverso i continenti su GeoTrivia Atlas.",
+      "intro": "Le rotte storiche seguono antichi percorsi carovanieri, strade imperiali e valichi strategici che ancora oggi sorreggono i trasporti."
+    },
+    "nl": {
+      "title": "Historische Routes en Handelscorridors | GeoTrivia Atlas",
+      "description": "Ontdek historische landroutes, oude keizerlijke wegen en eeuwenoude handelscorridors in de GeoTrivia Atlas.",
+      "intro": "Historische routes volgen oude karavaanpaden, keizerlijke postwegen en strategische bergpassen die nog altijd moderne wegen dragen."
+    },
+    "sv": {
+      "title": "Historiska Rutter och Landkorridorer | GeoTrivia Atlas",
+      "description": "Utforska historiska landvägar, forntida kejserliga vägar och urgamla handelskorridorer på GeoTrivia Atlas.",
+      "intro": "Historiska rutter följer gamla karavanleder, kejserliga postvägar och strategiska pass som fortfarande bär upp moderna transportleder."
+    },
+    "tr": {
+      "title": "Tarihi Rotalar ve Kara Koridorları | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta kıtalar arası tarihi kara yollarını, kadim imparatorluk güzergahlarını ve ticaret koridorlarını keşfedin.",
+      "intro": "Tarihi rotalar, günümüz otoyollarına ve demiryollarına hala temel oluşturan kadim kervan yollarını, imparatorluk caddelerini ve stratejik geçitleri izler."
+    },
+    "ar": {
+      "title": "الطرق التاريخية والممرات التجارية القديمة | أطلس جيو تريفيا",
+      "description": "استكشف الطرق التاريخية والممرات التجارية القديمة التي ربطت الإمبراطوريات والمدن عبر القرون في أطلس جيو تريفيا.",
+      "intro": "تتبع الطرق التاريخية مسارات القوافل والجيوش والطرق الإمبراطورية التي تحولت اليوم إلى شرايين نقل حديثة."
+    }
+  },
+  "communist-history": {
+    "slug": "communist-history",
+    "name": "communist-history",
+    "category": "World Landmarks",
+    "focusKeywords": [
+      "communist-history",
+      "communist-history geography",
+      "communist-history world exploration",
+      "communist-history field dispatches",
+      "Atlas communist-history"
+    ],
+    "updatedAt": "2026-11-29T16:35:11.857Z",
+    "en": {
+      "title": "communist-history — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under communist-history.",
+      "intro": "Welcome to the communist-history thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+    },
+    "es": {
+      "title": "communist-history — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo communist-history.",
+      "intro": "Bienvenido al archivo temático de communist-history en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+    },
+    "fr": {
+      "title": "communist-history — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous communist-history.",
+      "intro": "Bienvenue dans le dossier thématique communist-history du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+    },
+    "de": {
+      "title": "communist-history — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu communist-history.",
+      "intro": "Willkommen im Themenarchiv zu communist-history im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+    },
+    "pt": {
+      "title": "communist-history — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em communist-history.",
+      "intro": "Bem-vindo ao arquivo temático de communist-history no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+    },
+    "it": {
+      "title": "communist-history — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a communist-history.",
+      "intro": "Benvenuto nell'archivio tematico di communist-history su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+    },
+    "nl": {
+      "title": "communist-history — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over communist-history.",
+      "intro": "Welkom in het thematische archief over communist-history in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+    },
+    "sv": {
+      "title": "communist-history — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om communist-history.",
+      "intro": "Välkommen till temaarkivet för communist-history i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+    },
+    "tr": {
+      "title": "communist-history — Coğrafi Arşiv ve Saha Raporları",
+      "description": "communist-history kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas communist-history tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+    },
+    "ar": {
+      "title": "communist-history — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت communist-history في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع communist-history ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+    }
+  },
+  "architecture": {
+    "slug": "architecture",
+    "name": "architecture",
+    "category": "World Landmarks",
+    "focusKeywords": [
+      "architecture",
+      "architecture geography",
+      "architecture world exploration",
+      "architecture field dispatches",
+      "Atlas architecture"
+    ],
+    "updatedAt": "2026-11-29T16:35:11.857Z",
+    "en": {
+      "title": "architecture — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under architecture.",
+      "intro": "Welcome to the architecture thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+    },
+    "es": {
+      "title": "architecture — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo architecture.",
+      "intro": "Bienvenido al archivo temático de architecture en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+    },
+    "fr": {
+      "title": "architecture — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous architecture.",
+      "intro": "Bienvenue dans le dossier thématique architecture du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+    },
+    "de": {
+      "title": "architecture — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu architecture.",
+      "intro": "Willkommen im Themenarchiv zu architecture im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+    },
+    "pt": {
+      "title": "architecture — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em architecture.",
+      "intro": "Bem-vindo ao arquivo temático de architecture no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+    },
+    "it": {
+      "title": "architecture — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a architecture.",
+      "intro": "Benvenuto nell'archivio tematico di architecture su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+    },
+    "nl": {
+      "title": "architecture — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over architecture.",
+      "intro": "Welkom in het thematische archief over architecture in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+    },
+    "sv": {
+      "title": "architecture — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om architecture.",
+      "intro": "Välkommen till temaarkivet för architecture i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+    },
+    "tr": {
+      "title": "architecture — Coğrafi Arşiv ve Saha Raporları",
+      "description": "architecture kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas architecture tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+    },
+    "ar": {
+      "title": "architecture — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت architecture في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع architecture ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
     }
   }
 }
