@@ -1008,64 +1008,65 @@
   "natural-wonders": {
     "slug": "natural-wonders",
     "name": "Natural Wonders",
-    "category": "world-landmarks",
+    "category": "natural-wonders",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
     "focusKeywords": [
-      "Natural Wonders",
-      "Natural Wonders geography",
-      "Natural Wonders world exploration",
-      "Natural Wonders field dispatches",
-      "Atlas Natural Wonders"
+      "natural wonders",
+      "earth extremes",
+      "geological formations",
+      "monumental landscapes"
     ],
-    "updatedAt": "2026-09-20T23:48:59.396Z",
+    "updatedAt": "2026-11-29T17:57:21.524Z",
     "en": {
-      "title": "Natural Wonders — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under Natural Wonders.",
-      "intro": "Welcome to the Natural Wonders thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+      "title": "Monumental Natural Wonders and Geological Marvels | GeoTrivia Atlas",
+      "description": "Explore the world's most breathtaking natural wonders, monumental geological formations, and planetary landscapes on GeoTrivia Atlas.",
+      "intro": "Natural wonders encompass the most awe-inspiring geological formations, stepped waterfalls, and extreme planetary landscapes shaped across deep time."
     },
     "es": {
-      "title": "Natural Wonders — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo Natural Wonders.",
-      "intro": "Bienvenido al archivo temático de Natural Wonders en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+      "title": "Maravillas Naturales y Monumentos Geológicos | GeoTrivia Atlas",
+      "description": "Descubra las maravillas naturales más impresionantes y los monumentos geológicos de la Tierra y el espacio en GeoTrivia Atlas.",
+      "intro": "Las maravillas naturales reúnen las formaciones geológicas más imponentes, cataratas escalonadas y paisajes extremos moldeados a lo largo de eones."
     },
     "fr": {
-      "title": "Natural Wonders — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous Natural Wonders.",
-      "intro": "Bienvenue dans le dossier thématique Natural Wonders du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+      "title": "Merveilles Naturelles et Phénomènes Géologiques | GeoTrivia Atlas",
+      "description": "Explorez les merveilles naturelles et les phénomènes géologiques les plus impressionnants de la Terre et du système solaire sur GeoTrivia Atlas.",
+      "intro": "Les merveilles naturelles rassemblent les formations géologiques les plus spectaculaires, cascades en gradins et paysages extrêmes façonnés au fil des millénaires."
     },
     "de": {
-      "title": "Natural Wonders — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu Natural Wonders.",
-      "intro": "Willkommen im Themenarchiv zu Natural Wonders im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+      "title": "Monumentale Naturwunder und Geologische Phänomene | GeoTrivia Atlas",
+      "description": "Entdecken Sie die atemberaubendsten Naturwunder und geologischen Phänomene der Erde und des Weltraums im GeoTrivia Atlas.",
+      "intro": "Naturwunder umfassen die monumentalsten geologischen Formationen und extremen Landschaften der Erde und des Sonnensystems, von gewaltigen Canyons bis zu zweistufigen Monsunwasserfällen."
     },
     "pt": {
-      "title": "Natural Wonders — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em Natural Wonders.",
-      "intro": "Bem-vindo ao arquivo temático de Natural Wonders no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+      "title": "Maravilhas Naturais e Formações Geológicas Notáveis | GeoTrivia Atlas",
+      "description": "Descubra as maravilhas naturais mais fascinantes e os monumentos geológicos da Terra e do espaço no GeoTrivia Atlas.",
+      "intro": "As maravilhas naturais reúnem as formações geológicas mais impressionantes, cachoeiras em degraus e paisagens extremas esculpidas ao longo de eras."
     },
     "it": {
-      "title": "Natural Wonders — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a Natural Wonders.",
-      "intro": "Benvenuto nell'archivio tematico di Natural Wonders su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+      "title": "Meraviglie Naturali e Monumenti Geologici del Mondo | GeoTrivia Atlas",
+      "description": "Esplora le meraviglie naturali più straordinarie e i monumenti geologici della Terra e del sistema solare su GeoTrivia Atlas.",
+      "intro": "Le meraviglie naturali comprendono le formazioni geologiche più spettacolari, cascate a gradoni e paesaggi estremi scolpiti dalle forze planetarie."
     },
     "nl": {
-      "title": "Natural Wonders — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over Natural Wonders.",
-      "intro": "Welkom in het thematische archief over Natural Wonders in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+      "title": "Monumentale Natuurwonderen en Geologische Werelden | GeoTrivia Atlas",
+      "description": "Ontdek adembenemende natuurwonderen en unieke geologische verschijnselen op aarde en daarbuiten via de GeoTrivia Atlas.",
+      "intro": "Natuurwonderen omvatten de meest indrukwekkende geologische formaties, getrapte watervallen en extreme landschappen gevormd over miljarden jaren."
     },
     "sv": {
-      "title": "Natural Wonders — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om Natural Wonders.",
-      "intro": "Välkommen till temaarkivet för Natural Wonders i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+      "title": "Mäktiga Naturunderverk och Geologiska Fenomen | GeoTrivia Atlas",
+      "description": "Utforska världens mest häpnadsväckande naturunderverk och geologiska formationer på jorden och i rymden via GeoTrivia Atlas.",
+      "intro": "Naturunderverk omfattar de mest häpnadsväckande geologiska formationerna, trappade vattenfall och extrema landskap formade under årmiljarder."
     },
     "tr": {
-      "title": "Natural Wonders — Coğrafi Arşiv ve Saha Raporları",
-      "description": "Natural Wonders kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas Natural Wonders tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+      "title": "Dünyanın Görkemli Doğa Harikaları ve Jeolojik Oluşumları | GeoTrivia Atlas",
+      "description": "Dünyanın ve uzayın en büyüleyici doğa harikalarını ve jeolojik anıtlarını GeoTrivia Atlas ile derinlemesine keşfedin.",
+      "intro": "Doğa harikaları, derin kanyonlardan basamaklı muson şelalelerine kadar gezegensel güçlerin milyarlarca yıl boyunca şekillendirdiği en görkemli oluşumları kapsar."
     },
     "ar": {
-      "title": "Natural Wonders — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت Natural Wonders في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع Natural Wonders ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+      "title": "أروع العجائب والظواهر الطبيعية في العالم | أطلس جيو تريفيا",
+      "description": "استكشف أروع العجائب الطبيعية والتشكيلات الجيولوجية النادرة عبر كوكب الأرض وما وراءه، موثقة بأحدث الصور والتحليلات العلمية.",
+      "intro": "تضم العجائب الطبيعية أعظم الصروح الجيولوجية والظواهر الطبيعية الاستثنائية التي شكلتها قوى الأرض الكونية على مدار مليارات السنين. من الأخاديد السحيقة إلى البراكين الهادرة والشلالات الموسمية، تجسد هذه المعالم عظمة الطبيعة."
     }
   },
   "brazil": {
@@ -6365,64 +6366,65 @@
   "india": {
     "slug": "india",
     "name": "India",
-    "category": "world-landmarks",
+    "category": "natural-wonders",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
     "focusKeywords": [
-      "India",
-      "India geography",
-      "India world exploration",
-      "India field dispatches",
-      "Atlas India"
+      "india geography",
+      "indian subcontinent",
+      "deccan plateau",
+      "monsoon rivers"
     ],
-    "updatedAt": "2026-09-20T23:48:59.396Z",
+    "updatedAt": "2026-11-29T17:57:25.162Z",
     "en": {
-      "title": "India — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under India.",
-      "intro": "Welcome to the India thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+      "title": "India Geography and Natural Landmarks | GeoTrivia Atlas",
+      "description": "Explore India's vast geography, from Himalayan passes and Deccan plateaus to monsoon-fed gorges on GeoTrivia Atlas.",
+      "intro": "Spanning a diverse subcontinent, India encompasses towering mountain ranges, ancient basalt plateaus, and dramatic monsoon-carved river gorges."
     },
     "es": {
-      "title": "India — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo India.",
-      "intro": "Bienvenido al archivo temático de India en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+      "title": "Geografía de la India y Monumentos | GeoTrivia Atlas",
+      "description": "Explore la vasta geografía de la India, desde pasos del Himalaya y mesetas del Decán hasta gargantas monzónicas en GeoTrivia Atlas.",
+      "intro": "Extendida por un subcontinente diverso, la India abarca grandes cordilleras, mesetas basálticas antiguas y gargantas moldeadas por el monzón."
     },
     "fr": {
-      "title": "India — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous India.",
-      "intro": "Bienvenue dans le dossier thématique India du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+      "title": "Inde : Géographie et Merveilles Naturelles | GeoTrivia Atlas",
+      "description": "Explorez la vaste géographie de l'Inde, des cols himalayens aux plateaux du Deccan et gorges de mousson sur GeoTrivia Atlas.",
+      "intro": "Couvrant un sous-continent contrasté, l'Inde réunit hautes chaînes montagneuses, plateaux anciens et gorges sculptées par la mousson."
     },
     "de": {
-      "title": "India — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu India.",
-      "intro": "Willkommen im Themenarchiv zu India im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+      "title": "Indien: Geografie und Naturwunder | GeoTrivia Atlas",
+      "description": "Entdecken Sie Indiens vielfältige Geografie, vom Himalaya über das Dekkan-Plateau bis zu den Westghats im GeoTrivia Atlas.",
+      "intro": "Indien erstreckt sich über einen gesamten Subkontinent und vereint Hochgebirge, Basaltplateaus und saisonale Monsunflüsse."
     },
     "pt": {
-      "title": "India — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em India.",
-      "intro": "Bem-vindo ao arquivo temático de India no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+      "title": "Índia: Geografia e Marcos Naturais | GeoTrivia Atlas",
+      "description": "Explore a vasta geografia da Índia, dos passos do Himalaia aos planaltos do Decão e cânions de monção no GeoTrivia Atlas.",
+      "intro": "Abrangendo um subcontinente diverso, a Índia reúne cordilheiras imponentes, planaltos antigos e desfiladeiros moldados pelas monções."
     },
     "it": {
-      "title": "India — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a India.",
-      "intro": "Benvenuto nell'archivio tematico di India su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+      "title": "India: Geografia e Meraviglie Naturali | GeoTrivia Atlas",
+      "description": "Esplora la vasta geografia dell'India, dai valichi himalayani agli altopiani del Deccan fino alle gole monsoniche su GeoTrivia Atlas.",
+      "intro": "Estesa su un subcontinente ricco di contrasti, l'India racchiude grandi catene montuose, altopiani antichi e gole scolpite dai monsoni."
     },
     "nl": {
-      "title": "India — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over India.",
-      "intro": "Welkom in het thematische archief over India in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+      "title": "India: Geografie en Natuurwonderen | GeoTrivia Atlas",
+      "description": "Ontdek de veelzijdige geografie van India, van de Himalaya tot het Deccan-plateau en moessonkloven in de GeoTrivia Atlas.",
+      "intro": "India beslaat een uitgestrekt subcontinent met hoge bergketens, oude basaltplateaus en door de moesson uitgesleten rivierkloven."
     },
     "sv": {
-      "title": "India — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om India.",
-      "intro": "Välkommen till temaarkivet för India i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+      "title": "Indiens Geografi och Naturunder | GeoTrivia Atlas",
+      "description": "Upptäck Indiens vidsträckta geografi, från Himalayapass och Deccanplatån till monsunmatade raviner på GeoTrivia Atlas.",
+      "intro": "Indien spänner över en hel subkontinent med höga bergskedjor, urgamla basaltplatåer och dramatiska monsunraviner."
     },
     "tr": {
-      "title": "India — Coğrafi Arşiv ve Saha Raporları",
-      "description": "India kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas India tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+      "title": "Hindistan Coğrafyası ve Doğal Alanları | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta Himalayalar'dan Dekkan Platosu'na ve muson kanyonlarına uzanan Hindistan coğrafyasını keşfedin.",
+      "intro": "Geniş bir alt kıtaya yayılan Hindistan, yüksek dağ sıralarını, antik bazalt platolarını ve musonlarla oyulmuş nehir boğazlarını barındırır."
     },
     "ar": {
-      "title": "India — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت India في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع India ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+      "title": "الهند: الجغرافيا والمعالم الطبيعية | أطلس جيو تريفيا",
+      "description": "استكشف جغرافيا الهند المتنوعة من جبال الهيمالايا إلى هضبة الدكن وشلالات الغات الغربية عبر أطلس جيو تريفيا.",
+      "intro": "تمتد الهند عبر قارة مصغرة من القمم الجليدية إلى الهضاب البركانية والوديان الموسمية التي تغذيها الرياح الموسمية."
     }
   },
   "tiranga": {
@@ -8824,63 +8826,64 @@
     "slug": "waterfalls",
     "name": "Waterfalls",
     "category": "natural-wonders",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
     "focusKeywords": [
-      "Waterfalls",
-      "Waterfalls geography",
-      "Waterfalls world exploration",
-      "Waterfalls field dispatches",
-      "Atlas Waterfalls"
+      "waterfalls",
+      "cataracts",
+      "river gorges",
+      "hydrology"
     ],
-    "updatedAt": "2026-09-20T23:48:59.397Z",
+    "updatedAt": "2026-11-29T17:57:31.103Z",
     "en": {
-      "title": "Waterfalls — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under Waterfalls.",
-      "intro": "Welcome to the Waterfalls thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+      "title": "Waterfalls and Multi-Tiered Cataracts | GeoTrivia Atlas",
+      "description": "Explore spectacular waterfalls, multi-tiered cataracts, and carved river gorges around the world on GeoTrivia Atlas.",
+      "intro": "Waterfalls reveal how geological faults, layered bedrock, and seasonal surges sculpt dramatic vertical drops across river basins."
     },
     "es": {
-      "title": "Waterfalls — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo Waterfalls.",
-      "intro": "Bienvenido al archivo temático de Waterfalls en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+      "title": "Cascadas y Cataratas del Mundo | GeoTrivia Atlas",
+      "description": "Explore espectaculares cascadas, cataratas escalonadas y gargantas fluviales en todo el mundo en GeoTrivia Atlas.",
+      "intro": "Las cascadas muestran cómo las fallas geológicas, los estratos rocosos y las crecidas estacionales esculpen saltos verticales en los ríos."
     },
     "fr": {
-      "title": "Waterfalls — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous Waterfalls.",
-      "intro": "Bienvenue dans le dossier thématique Waterfalls du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+      "title": "Cascades et Cataractes du Monde | GeoTrivia Atlas",
+      "description": "Explorez des cascades spectaculaires, cataractes en gradins et gorges fluviales à travers le monde sur GeoTrivia Atlas.",
+      "intro": "Les cascades révèlent comment failles géologiques, strates rocheuses et crues saisonnières sculptent des chutes spectaculaires."
     },
     "de": {
-      "title": "Waterfalls — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu Waterfalls.",
-      "intro": "Willkommen im Themenarchiv zu Waterfalls im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+      "title": "Wasserfälle und Katarakte der Welt | GeoTrivia Atlas",
+      "description": "Entdecken Sie spektakuläre Wasserfälle, gestufte Katarakte und tief eingeschnittene Flussschluchten weltweit im GeoTrivia Atlas.",
+      "intro": "Wasserfälle zeigen die gewaltige Erosionskraft strömender Flüsse über harte Gesteinsstufen und tektonische Bruchkanten hinweg."
     },
     "pt": {
-      "title": "Waterfalls — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em Waterfalls.",
-      "intro": "Bem-vindo ao arquivo temático de Waterfalls no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+      "title": "Cachoeiras e Cataratas do Mundo | GeoTrivia Atlas",
+      "description": "Explore cachoeiras espetaculares, cataratas em degraus e cânions fluviais pelo mundo no GeoTrivia Atlas.",
+      "intro": "As cachoeiras revelam como falhas geológicas, camadas rochosas e cheias sazonais esculpem quedas verticais impressionantes."
     },
     "it": {
-      "title": "Waterfalls — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a Waterfalls.",
-      "intro": "Benvenuto nell'archivio tematico di Waterfalls su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+      "title": "Cascate e Cateratte del Mondo | GeoTrivia Atlas",
+      "description": "Esplora cascate spettacolari, cateratte a gradoni e gole fluviali scolpite in tutto il mondo su GeoTrivia Atlas.",
+      "intro": "Le cascate mostrano come faglie geologiche, strati rocciosi e piene stagionali modellino spettacolari salti verticali."
     },
     "nl": {
-      "title": "Waterfalls — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over Waterfalls.",
-      "intro": "Welkom in het thematische archief over Waterfalls in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+      "title": "Watervallen en Rivierkloven | GeoTrivia Atlas",
+      "description": "Ontdek spectaculaire watervallen, getrapte cataracts en uitgesleten rivierkloven wereldwijd in de GeoTrivia Atlas.",
+      "intro": "Watervallen tonen hoe geologische breuken, gelaagd gesteente en seizoenspieken indrukwekkende vervallen in rivieren uitslijpen."
     },
     "sv": {
-      "title": "Waterfalls — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om Waterfalls.",
-      "intro": "Välkommen till temaarkivet för Waterfalls i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+      "title": "Vattenfall och Katarakter i Världen | GeoTrivia Atlas",
+      "description": "Utforska spektakulära vattenfall, flerstegskatarakter och utskurna flodraviner världen över på GeoTrivia Atlas.",
+      "intro": "Vattenfall visar hur geologiska förkastningar, lagrad berggrund och säsongsflöden mejslar ut dramatiska fall i floder."
     },
     "tr": {
-      "title": "Waterfalls — Coğrafi Arşiv ve Saha Raporları",
-      "description": "Waterfalls kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas Waterfalls tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+      "title": "Dünyanın Şelaleleri ve Çağlayanları | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta dünyanın dört bir yanındaki görkemli şelaleleri, kademeli çağlayanları ve nehir kanyonlarını keşfedin.",
+      "intro": "Şelaleler, jeolojik fayların, katmanlı ana kayaların ve mevsimsel taşkınların nehir yataklarında nasıl dikey düşüşler oyduğunu gösterir."
     },
     "ar": {
-      "title": "Waterfalls — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت Waterfalls في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع Waterfalls ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+      "title": "الشلالات والمنحدرات المائية العالمية | أطلس جيو تريفيا",
+      "description": "استكشف أشهر الشلالات العالمية والمنحدرات المائية المتدرجة التي نحتتها الأنهار عبر الصخور في أطلس جيو تريفيا.",
+      "intro": "تكشف الشلالات عن القوة النحتية للمياه الجارية عبر الطبقات الصخرية الصلبة، من الشلالات الاستوائية إلى السلاسل الجبلية الموسمية."
     }
   },
   "rainforest": {
@@ -23967,6 +23970,449 @@
       "title": "architecture — الأرشيف الجغرافي والتقارير الاستكشافية",
       "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت architecture في أطلس جيو تريفيا.",
       "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع architecture ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+    }
+  },
+  "karnataka": {
+    "slug": "karnataka",
+    "name": "Karnataka",
+    "category": "natural-wonders",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
+    "focusKeywords": [
+      "karnataka",
+      "belagavi",
+      "gokak",
+      "south india waterfalls"
+    ],
+    "updatedAt": "2026-11-29T17:57:29.805Z",
+    "en": {
+      "title": "Karnataka Geography and Waterfalls | GeoTrivia Atlas",
+      "description": "Discover Karnataka's dramatic Western Ghats escarpments, monsoon waterfalls, and Deccan river valleys on GeoTrivia Atlas.",
+      "intro": "Stretching from the Arabian Sea and forested Western Ghats onto the Deccan Plateau, Karnataka hosts dramatic gorges and seasonal cataracts."
+    },
+    "es": {
+      "title": "Geografía de Karnataka y Cascadas | GeoTrivia Atlas",
+      "description": "Descubra los escarpes de Karnataka en los Ghats occidentales, sus cascadas monzónicas y valles fluviales en GeoTrivia Atlas.",
+      "intro": "Extendida desde los Ghats occidentales hasta la meseta del Decán, Karnataka alberga espectaculares gargantas y cascadas estacionales."
+    },
+    "fr": {
+      "title": "Karnataka : Géographie et Cascades | GeoTrivia Atlas",
+      "description": "Découvrez les escarpements du Karnataka dans les Ghâts occidentaux, ses chutes de mousson et vallées fluviales sur GeoTrivia Atlas.",
+      "intro": "Déployé des Ghâts occidentaux boisés jusqu'au plateau du Deccan, le Karnataka abrite de spectaculaires gorges et cascades saisonnières."
+    },
+    "de": {
+      "title": "Karnataka: Geografie und Wasserfälle | GeoTrivia Atlas",
+      "description": "Entdecken Sie die Geografie Karnatakas, seine Monsunwasserfälle und Hochebenen im Süden Indiens im GeoTrivia Atlas.",
+      "intro": "Karnataka erstreckt sich von den bewaldeten Westghats bis zum trockeneren Dekkan-Plateau und beherbergt eindrucksvolle Wasserfälle und Flussschluchten."
+    },
+    "pt": {
+      "title": "Karnataka: Geografia e Cachoeiras | GeoTrivia Atlas",
+      "description": "Descubra as escarpas de Karnataka nos Gates Ocidentais, suas cachoeiras de monção e vales fluviais no GeoTrivia Atlas.",
+      "intro": "Estendendo-se dos Gates Ocidentais ao planalto do Decão, Karnataka abriga cânions dramáticos e cachoeiras sazonais."
+    },
+    "it": {
+      "title": "Karnataka: Geografia e Cascate | GeoTrivia Atlas",
+      "description": "Scopri le scarpate del Karnataka nei Ghati occidentali, le cascate monsoniche e le valli fluviali su GeoTrivia Atlas.",
+      "intro": "Esteso dai Ghati occidentali fino all'altopiano del Deccan, il Karnataka ospita gole spettacolari e cascate stagionali."
+    },
+    "nl": {
+      "title": "Karnataka: Geografie en Watervallen | GeoTrivia Atlas",
+      "description": "Ontdek de steile West-Ghats van Karnataka, moessonwatervallen en rivierdalen in de GeoTrivia Atlas.",
+      "intro": "Karnataka strekt zich uit van de beboste West-Ghats tot het Deccan-plateau en herbergt diepe kloven en seizoensgebonden watervallen."
+    },
+    "sv": {
+      "title": "Karnatakas Geografi och Vattenfall | GeoTrivia Atlas",
+      "description": "Upptäck Karnatakas branta sluttningar i Västra Ghats, monsunvattenfall och floddalar på GeoTrivia Atlas.",
+      "intro": "Karnataka sträcker sig från skogsklädda Västra Ghats ut på Deccanplatån och rymmer dramatiska raviner och säsongsbetonade vattenfall."
+    },
+    "tr": {
+      "title": "Karnataka Coğrafyası ve Şelaleleri | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta Karnataka'nın Batı Gat yamaçlarını, muson şelalelerini ve Dekkan nehir vadilerini keşfedin.",
+      "intro": "Ormanlık Batı Gatlar'dan Dekkan Platosu'na uzanan Karnataka, görkemli kanyonlara ve mevsimlik çağlayanlara ev sahipliği yapar."
+    },
+    "ar": {
+      "title": "كارناتاكا: الشلالات والجغرافيا الطبيعية | أطلس جيو تريفيا",
+      "description": "اكتشف جغرافيا ولاية كارناتاكا الهندية وشلالاتها الموسمية ومعالمها الصخرية في جنوب الهند عبر أطلس جيو تريفيا.",
+      "intro": "تمتد كارناتاكا من ساحل بحر العرب وجبال الغات الغربية إلى هضاب الدكن الداخلية الغنية بالأنهار والشلالات."
+    }
+  },
+  "western-ghats": {
+    "slug": "western-ghats",
+    "name": "Western Ghats",
+    "category": "natural-wonders",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
+    "focusKeywords": [
+      "western ghats",
+      "sahyadri mountains",
+      "monsoon ecology",
+      "indian escarpment"
+    ],
+    "updatedAt": "2026-11-29T17:57:31.955Z",
+    "en": {
+      "title": "Western Ghats Escarpment and Monsoon Rivers | GeoTrivia Atlas",
+      "description": "Explore India's Western Ghats, an ancient mountain escarpment driving monsoon rainfall, river headwaters, and biodiversity on GeoTrivia Atlas.",
+      "intro": "Running parallel to India's western coast, the Western Ghats intercept monsoon winds to feed dramatic river gorges and stepped waterfalls."
+    },
+    "es": {
+      "title": "Ghats Occidentales y Ríos Monzónicos | GeoTrivia Atlas",
+      "description": "Explore los Ghats occidentales de la India, una cordillera ancestral que impulsa el monzón y alimenta grandes cascadas en GeoTrivia Atlas.",
+      "intro": "Paralelos a la costa occidental india, los Ghats occidentales interceptan los vientos del monzón y alimentan gargantas y saltos de agua."
+    },
+    "fr": {
+      "title": "Ghâts Occidentaux et Rivières de Mousson | GeoTrivia Atlas",
+      "description": "Explorez les Ghâts occidentaux de l'Inde, un escarpement montagneux façonnant la mousson et les rivières sur GeoTrivia Atlas.",
+      "intro": "Parallèles à la côte occidentale de l'Inde, les Ghâts occidentaux interceptent la mousson pour alimenter gorges et cascades étagées."
+    },
+    "de": {
+      "title": "Westghats: Gebirge und Monsunlandschaft | GeoTrivia Atlas",
+      "description": "Entdecken Sie die Westghats in Indien, ihr Gebirgsrelief, ihre Monsunflüsse und Artenvielfalt im GeoTrivia Atlas.",
+      "intro": "Die Westghats verlaufen entlang der Westküste Indiens, fangen den Südwestmonsun ab und speisen zahllose Schluchten und Wasserfälle."
+    },
+    "pt": {
+      "title": "Gates Ocidentais e Rios de Monção | GeoTrivia Atlas",
+      "description": "Explore os Gates Ocidentais da Índia, uma escarpa ancestral que impulsiona as monções e alimenta cachoeiras no GeoTrivia Atlas.",
+      "intro": "Paralelos à costa oeste da Índia, os Gates Ocidentais interceptam os ventos de monção e alimentam cânions e quedas d'água."
+    },
+    "it": {
+      "title": "Ghati Occidentali e Fiumi Monsonici | GeoTrivia Atlas",
+      "description": "Esplora i Ghati occidentali dell'India, una catena montuosa che guida i monsoni e alimenta spettacolari cascate su GeoTrivia Atlas.",
+      "intro": "Paralleli alla costa occidentale indiana, i Ghati occidentali intercettano i venti monsonici alimentando gole e cascate a gradoni."
+    },
+    "nl": {
+      "title": "West-Ghats: Gebergte en Moessonrivieren | GeoTrivia Atlas",
+      "description": "Ontdek de West-Ghats van India, een eeuwenoude bergkam die moessonregens en watervallen voedt in de GeoTrivia Atlas.",
+      "intro": "Evenwijdig aan de westkust van India vangen de West-Ghats de moessonwinden op, wat diepe kloven en getrapte watervallen voedt."
+    },
+    "sv": {
+      "title": "Västra Ghats och Monsunfloder | GeoTrivia Atlas",
+      "description": "Utforska Västra Ghats i Indien, en urgammal bergskedja som styr monsunregn och matar vattenfall på GeoTrivia Atlas.",
+      "intro": "Västra Ghats löper parallellt med Indiens västkust och fångar upp monsunvindarna för att föda raviner och trappade vattenfall."
+    },
+    "tr": {
+      "title": "Batı Gat Dağları ve Muson Nehirleri | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta Hindistan'ın muson yağışlarını ve nehir şelalelerini besleyen Batı Gat Dağları'nı keşfedin.",
+      "intro": "Hindistan'ın batı kıyısına paralel uzanan Batı Gatlar, muson rüzgarlarını yakalayarak derin kanyonları ve basamaklı şelaleleri besler."
+    },
+    "ar": {
+      "title": "جبال الغات الغربية: الجغرافيا والبيئة | أطلس جيو تريفيا",
+      "description": "استكشف سلسلة جبال الغات الغربية في الهند وتنوعها البيئي وشلالاتها الموسمية عبر أطلس جيو تريفيا.",
+      "intro": "تمتد جبال الغات الغربية بموازاة الساحل الغربي للهند، حاجزةً الرياح الموسمية ومغذيةً أنهاراً وشلالات متدفقة نحو هضبة الدكن."
+    }
+  },
+  "paradoxes": {
+    "slug": "paradoxes",
+    "name": "paradoxes",
+    "category": "Geographic Paradoxes",
+    "focusKeywords": [
+      "paradoxes",
+      "paradoxes geography",
+      "paradoxes world exploration",
+      "paradoxes field dispatches",
+      "Atlas paradoxes"
+    ],
+    "updatedAt": "2026-11-30T16:35:24.956Z",
+    "en": {
+      "title": "paradoxes — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under paradoxes.",
+      "intro": "Welcome to the paradoxes thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+    },
+    "es": {
+      "title": "paradoxes — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo paradoxes.",
+      "intro": "Bienvenido al archivo temático de paradoxes en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+    },
+    "fr": {
+      "title": "paradoxes — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous paradoxes.",
+      "intro": "Bienvenue dans le dossier thématique paradoxes du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+    },
+    "de": {
+      "title": "paradoxes — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu paradoxes.",
+      "intro": "Willkommen im Themenarchiv zu paradoxes im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+    },
+    "pt": {
+      "title": "paradoxes — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em paradoxes.",
+      "intro": "Bem-vindo ao arquivo temático de paradoxes no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+    },
+    "it": {
+      "title": "paradoxes — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a paradoxes.",
+      "intro": "Benvenuto nell'archivio tematico di paradoxes su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+    },
+    "nl": {
+      "title": "paradoxes — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over paradoxes.",
+      "intro": "Welkom in het thematische archief over paradoxes in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+    },
+    "sv": {
+      "title": "paradoxes — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om paradoxes.",
+      "intro": "Välkommen till temaarkivet för paradoxes i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+    },
+    "tr": {
+      "title": "paradoxes — Coğrafi Arşiv ve Saha Raporları",
+      "description": "paradoxes kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas paradoxes tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+    },
+    "ar": {
+      "title": "paradoxes — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت paradoxes في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع paradoxes ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+    }
+  },
+  "geographic-paradox": {
+    "slug": "geographic-paradox",
+    "name": "geographic-paradox",
+    "category": "Geographic Paradoxes",
+    "focusKeywords": [
+      "geographic-paradox",
+      "geographic-paradox geography",
+      "geographic-paradox world exploration",
+      "geographic-paradox field dispatches",
+      "Atlas geographic-paradox"
+    ],
+    "updatedAt": "2026-11-30T16:35:24.956Z",
+    "en": {
+      "title": "geographic-paradox — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under geographic-paradox.",
+      "intro": "Welcome to the geographic-paradox thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+    },
+    "es": {
+      "title": "geographic-paradox — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo geographic-paradox.",
+      "intro": "Bienvenido al archivo temático de geographic-paradox en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+    },
+    "fr": {
+      "title": "geographic-paradox — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous geographic-paradox.",
+      "intro": "Bienvenue dans le dossier thématique geographic-paradox du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+    },
+    "de": {
+      "title": "geographic-paradox — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu geographic-paradox.",
+      "intro": "Willkommen im Themenarchiv zu geographic-paradox im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+    },
+    "pt": {
+      "title": "geographic-paradox — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em geographic-paradox.",
+      "intro": "Bem-vindo ao arquivo temático de geographic-paradox no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+    },
+    "it": {
+      "title": "geographic-paradox — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a geographic-paradox.",
+      "intro": "Benvenuto nell'archivio tematico di geographic-paradox su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+    },
+    "nl": {
+      "title": "geographic-paradox — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over geographic-paradox.",
+      "intro": "Welkom in het thematische archief over geographic-paradox in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+    },
+    "sv": {
+      "title": "geographic-paradox — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om geographic-paradox.",
+      "intro": "Välkommen till temaarkivet för geographic-paradox i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+    },
+    "tr": {
+      "title": "geographic-paradox — Coğrafi Arşiv ve Saha Raporları",
+      "description": "geographic-paradox kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas geographic-paradox tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+    },
+    "ar": {
+      "title": "geographic-paradox — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت geographic-paradox في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع geographic-paradox ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+    }
+  },
+  "balkan-wars": {
+    "slug": "balkan-wars",
+    "name": "balkan-wars",
+    "category": "Geographic Paradoxes",
+    "focusKeywords": [
+      "balkan-wars",
+      "balkan-wars geography",
+      "balkan-wars world exploration",
+      "balkan-wars field dispatches",
+      "Atlas balkan-wars"
+    ],
+    "updatedAt": "2026-11-30T16:35:24.956Z",
+    "en": {
+      "title": "balkan-wars — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under balkan-wars.",
+      "intro": "Welcome to the balkan-wars thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+    },
+    "es": {
+      "title": "balkan-wars — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo balkan-wars.",
+      "intro": "Bienvenido al archivo temático de balkan-wars en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+    },
+    "fr": {
+      "title": "balkan-wars — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous balkan-wars.",
+      "intro": "Bienvenue dans le dossier thématique balkan-wars du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+    },
+    "de": {
+      "title": "balkan-wars — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu balkan-wars.",
+      "intro": "Willkommen im Themenarchiv zu balkan-wars im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+    },
+    "pt": {
+      "title": "balkan-wars — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em balkan-wars.",
+      "intro": "Bem-vindo ao arquivo temático de balkan-wars no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+    },
+    "it": {
+      "title": "balkan-wars — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a balkan-wars.",
+      "intro": "Benvenuto nell'archivio tematico di balkan-wars su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+    },
+    "nl": {
+      "title": "balkan-wars — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over balkan-wars.",
+      "intro": "Welkom in het thematische archief over balkan-wars in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+    },
+    "sv": {
+      "title": "balkan-wars — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om balkan-wars.",
+      "intro": "Välkommen till temaarkivet för balkan-wars i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+    },
+    "tr": {
+      "title": "balkan-wars — Coğrafi Arşiv ve Saha Raporları",
+      "description": "balkan-wars kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas balkan-wars tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+    },
+    "ar": {
+      "title": "balkan-wars — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت balkan-wars في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع balkan-wars ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+    }
+  },
+  "serbian-history": {
+    "slug": "serbian-history",
+    "name": "serbian-history",
+    "category": "Geographic Paradoxes",
+    "focusKeywords": [
+      "serbian-history",
+      "serbian-history geography",
+      "serbian-history world exploration",
+      "serbian-history field dispatches",
+      "Atlas serbian-history"
+    ],
+    "updatedAt": "2026-11-30T16:35:24.956Z",
+    "en": {
+      "title": "serbian-history — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under serbian-history.",
+      "intro": "Welcome to the serbian-history thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+    },
+    "es": {
+      "title": "serbian-history — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo serbian-history.",
+      "intro": "Bienvenido al archivo temático de serbian-history en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+    },
+    "fr": {
+      "title": "serbian-history — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous serbian-history.",
+      "intro": "Bienvenue dans le dossier thématique serbian-history du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+    },
+    "de": {
+      "title": "serbian-history — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu serbian-history.",
+      "intro": "Willkommen im Themenarchiv zu serbian-history im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+    },
+    "pt": {
+      "title": "serbian-history — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em serbian-history.",
+      "intro": "Bem-vindo ao arquivo temático de serbian-history no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+    },
+    "it": {
+      "title": "serbian-history — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a serbian-history.",
+      "intro": "Benvenuto nell'archivio tematico di serbian-history su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+    },
+    "nl": {
+      "title": "serbian-history — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over serbian-history.",
+      "intro": "Welkom in het thematische archief over serbian-history in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+    },
+    "sv": {
+      "title": "serbian-history — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om serbian-history.",
+      "intro": "Välkommen till temaarkivet för serbian-history i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+    },
+    "tr": {
+      "title": "serbian-history — Coğrafi Arşiv ve Saha Raporları",
+      "description": "serbian-history kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas serbian-history tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+    },
+    "ar": {
+      "title": "serbian-history — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت serbian-history في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع serbian-history ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+    }
+  },
+  "albanian-history": {
+    "slug": "albanian-history",
+    "name": "albanian-history",
+    "category": "Geographic Paradoxes",
+    "focusKeywords": [
+      "albanian-history",
+      "albanian-history geography",
+      "albanian-history world exploration",
+      "albanian-history field dispatches",
+      "Atlas albanian-history"
+    ],
+    "updatedAt": "2026-11-30T16:35:24.956Z",
+    "en": {
+      "title": "albanian-history — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under albanian-history.",
+      "intro": "Welcome to the albanian-history thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+    },
+    "es": {
+      "title": "albanian-history — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo albanian-history.",
+      "intro": "Bienvenido al archivo temático de albanian-history en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+    },
+    "fr": {
+      "title": "albanian-history — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous albanian-history.",
+      "intro": "Bienvenue dans le dossier thématique albanian-history du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+    },
+    "de": {
+      "title": "albanian-history — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu albanian-history.",
+      "intro": "Willkommen im Themenarchiv zu albanian-history im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+    },
+    "pt": {
+      "title": "albanian-history — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em albanian-history.",
+      "intro": "Bem-vindo ao arquivo temático de albanian-history no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+    },
+    "it": {
+      "title": "albanian-history — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a albanian-history.",
+      "intro": "Benvenuto nell'archivio tematico di albanian-history su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+    },
+    "nl": {
+      "title": "albanian-history — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over albanian-history.",
+      "intro": "Welkom in het thematische archief over albanian-history in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+    },
+    "sv": {
+      "title": "albanian-history — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om albanian-history.",
+      "intro": "Välkommen till temaarkivet för albanian-history i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+    },
+    "tr": {
+      "title": "albanian-history — Coğrafi Arşiv ve Saha Raporları",
+      "description": "albanian-history kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas albanian-history tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+    },
+    "ar": {
+      "title": "albanian-history — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت albanian-history في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع albanian-history ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
     }
   }
 }
