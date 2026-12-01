@@ -12606,64 +12606,65 @@
   "central-europe": {
     "slug": "central-europe",
     "name": "Central Europe",
-    "category": "world-landmarks",
+    "category": "cities-and-capitals",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
     "focusKeywords": [
-      "Central Europe",
-      "Central Europe geography",
-      "Central Europe world exploration",
-      "Central Europe field dispatches",
-      "Atlas Central Europe"
+      "central europe",
+      "european history",
+      "historic towns",
+      "continental crossroads"
     ],
-    "updatedAt": "2026-09-20T23:48:59.397Z",
+    "updatedAt": "2026-11-30T17:20:03.978Z",
     "en": {
-      "title": "Central Europe — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under Central Europe.",
-      "intro": "Welcome to the Central Europe thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+      "title": "Central Europe Geography and Historic Towns | GeoTrivia Atlas",
+      "description": "Explore Central Europe's historic towns, river corridors, and centuries of shifting political frontiers on GeoTrivia Atlas.",
+      "intro": "At the geographic heart of the continent, Central Europe links medieval trade cities, river basins, and centuries of evolving borders."
     },
     "es": {
-      "title": "Central Europe — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo Central Europe.",
-      "intro": "Bienvenido al archivo temático de Central Europe en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+      "title": "Europa Central: Geografía e Historia | GeoTrivia Atlas",
+      "description": "Explore las ciudades históricas, corredores fluviales y fronteras cambiantes de Europa Central en GeoTrivia Atlas.",
+      "intro": "En el corazón geográfico del continente, Europa Central enlaza ciudades comerciales medievales, cuencas fluviales y fronteras históricas."
     },
     "fr": {
-      "title": "Central Europe — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous Central Europe.",
-      "intro": "Bienvenue dans le dossier thématique Central Europe du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+      "title": "Europe Centrale : Géographie et Villes Historiques | GeoTrivia Atlas",
+      "description": "Explorez les villes historiques, corridors fluviaux et frontières mouvantes d'Europe centrale sur GeoTrivia Atlas.",
+      "intro": "Au cœur géographique du continent, l'Europe centrale réunit cités marchandes médiévales, bassins fluviaux et frontières façonnées par l'histoire."
     },
     "de": {
-      "title": "Central Europe — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu Central Europe.",
-      "intro": "Willkommen im Themenarchiv zu Central Europe im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+      "title": "Mitteleuropa: Geografie und Geschichte | GeoTrivia Atlas",
+      "description": "Entdecken Sie Mitteleuropas Geografie, historische Städte und grenzüberschreitende Kulturlandschaften im GeoTrivia Atlas.",
+      "intro": "Mitteleuropa bildet ein historisches Herzstück des Kontinents mit mittelalterlichen Marktstädten, Flusskorridoren und wechselvollen Grenzen."
     },
     "pt": {
-      "title": "Central Europe — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em Central Europe.",
-      "intro": "Bem-vindo ao arquivo temático de Central Europe no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+      "title": "Europa Central: Geografia e História | GeoTrivia Atlas",
+      "description": "Explore as cidades históricas, corredores fluviais e fronteiras históricas da Europa Central no GeoTrivia Atlas.",
+      "intro": "No coração geográfico do continente, a Europa Central reúne cidades comerciais medievais, bacias hidrográficas e fronteiras históricas."
     },
     "it": {
-      "title": "Central Europe — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a Central Europe.",
-      "intro": "Benvenuto nell'archivio tematico di Central Europe su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+      "title": "Europa Centrale: Geografia e Storia | GeoTrivia Atlas",
+      "description": "Esplora le città storiche, i corridoi fluviali e i confini mutevoli dell'Europa centrale su GeoTrivia Atlas.",
+      "intro": "Nel cuore geografico del continente, l'Europa centrale collega città mercantili medievali, bacini fluviali e confini storici."
     },
     "nl": {
-      "title": "Central Europe — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over Central Europe.",
-      "intro": "Welkom in het thematische archief over Central Europe in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+      "title": "Centraal-Europa: Geografie en Geschiedenis | GeoTrivia Atlas",
+      "description": "Ontdek de historische steden, riviercorridors en verschuivende grenzen van Centraal-Europa in de GeoTrivia Atlas.",
+      "intro": "In het geografische hart van het continent verbindt Centraal-Europa middeleeuwse handelssteden met eeuwenlange grensgeschiedenis."
     },
     "sv": {
-      "title": "Central Europe — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om Central Europe.",
-      "intro": "Välkommen till temaarkivet för Central Europe i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+      "title": "Centraleuropas Geografi och Historia | GeoTrivia Atlas",
+      "description": "Utforska Centraleuropas historiska städer, flodkorridorer och skiftande politiska gränser på GeoTrivia Atlas.",
+      "intro": "I kontinentens geografiska hjärta förenar Centraleuropa medeltida handelsstäder, floddalar och århundraden av gränsförändringar."
     },
     "tr": {
-      "title": "Central Europe — Coğrafi Arşiv ve Saha Raporları",
-      "description": "Central Europe kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas Central Europe tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+      "title": "Orta Avrupa Coğrafyası ve Tarihi | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta Orta Avrupa'nın tarihi kasabalarını, nehir koridorlarını ve değişen siyasi sınırlarını keşfedin.",
+      "intro": "Kıtanın coğrafi kalbinde yer alan Orta Avrupa, ortaçağ ticaret şehirlerini, nehir havzalarını ve yüzyıllık sınır değişimlerini bir araya getirir."
     },
     "ar": {
-      "title": "Central Europe — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت Central Europe في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع Central Europe ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+      "title": "وسط أوروبا: الجغرافيا والتاريخ | أطلس جيو تريفيا",
+      "description": "استكشف جغرافيا وسط أوروبا ومدنها التاريخية وتحولات حدودها عبر الإمبراطوريات في أطلس جيو تريفيا.",
+      "intro": "يشكل وسط أوروبا ملتقى تاريخياً لحضارات القارة، حافلاً بالبلدات القروسطية والأنهار التجارية والحدود المتغيرة."
     }
   },
   "harbor-city": {
@@ -16207,119 +16208,120 @@
       "border towns",
       "settlements"
     ],
-    "updatedAt": "2026-11-23T17:36:09.362Z",
+    "updatedAt": "2026-11-30T17:19:53.828Z",
     "en": {
-      "title": "Cities, Capitals, and Border Settlements | GeoTrivia Atlas",
-      "description": "Explore remarkable cities, capitals, and divided border towns around the world on GeoTrivia Atlas.",
-      "intro": "Cities & Capitals examines both historic metropolises and divided border settlements where treaties, topography, and sovereignty collide."
+      "title": "Cities, Capitals, and Municipal Paradoxes | GeoTrivia Atlas",
+      "description": "Explore remarkable cities, capitals, and towns with unusual administrative borders worldwide on GeoTrivia Atlas.",
+      "intro": "Cities & Capitals examines historic metropolises, divided border settlements, and towns with paradoxical municipal boundaries."
     },
     "es": {
-      "title": "Ciudades, Capitales y Pueblos Fronterizos | GeoTrivia Atlas",
-      "description": "Explore ciudades singulares, capitales y pueblos fronterizos divididos en todo el mundo en GeoTrivia Atlas.",
-      "intro": "Ciudades y Capitales reúne metrópolis históricas y aldeas fronterizas divididas donde los tratados y la geografía transforman la vida cotidiana."
+      "title": "Ciudades, Capitales y Enclaves Singulares | GeoTrivia Atlas",
+      "description": "Explore ciudades singulares, capitales y localidades con fronteras administrativas peculiares en GeoTrivia Atlas.",
+      "intro": "Ciudades y Capitales reúne metrópolis históricas, aldeas fronterizas divididas y pueblos con singulares paradojas municipales."
     },
     "fr": {
-      "title": "Villes, Capitales et Villages Frontaliers | GeoTrivia Atlas",
-      "description": "Explorez des villes singulières, capitales et villages frontaliers divisés à travers le monde sur GeoTrivia Atlas.",
-      "intro": "Villes & Capitales explore autant les métropoles historiques que les bourgs frontaliers coupés par les traités et la géographie."
+      "title": "Villes, Capitales et Paradoxes Municipaux | GeoTrivia Atlas",
+      "description": "Explorez des villes singulières, capitales et communes aux limites administratives insolites sur GeoTrivia Atlas.",
+      "intro": "Villes & Capitales explore autant les métropoles historiques que les cités marquées par des frontières ou paradoxes administratifs."
     },
     "de": {
       "title": "Städte, Hauptstädte und Grenzorte | GeoTrivia Atlas",
-      "description": "Entdecken Sie Städte, Hauptstädte und außergewöhnliche Grenzorte weltweit im GeoTrivia Atlas.",
-      "intro": "Städte & Hauptstädte beleuchtet urbane Zentren ebenso wie geteilte Grenzdörfer, an denen Politik und Topografie den Alltag bestimmen."
+      "description": "Entdecken Sie Städte, Hauptstädte und außergewöhnliche Verwaltungsorte weltweit im GeoTrivia Atlas.",
+      "intro": "Städte & Hauptstädte beleuchtet urbane Zentren ebenso wie Städte mit kuriosen Verwaltungsgrenzen, an denen Geschichte und Politik den Alltag prägen."
     },
     "pt": {
-      "title": "Cidades, Capitais e Vilarejos Fronteiriços | GeoTrivia Atlas",
-      "description": "Explore cidades notáveis, capitais e vilarejos fronteiriços divididos pelo mundo no GeoTrivia Atlas.",
-      "intro": "Cidades & Capitais examina metrópoles históricas e povoados divididos por fronteiras onde tratados e geografia colidem."
+      "title": "Cidades, Capitais e Paradoxos Municipais | GeoTrivia Atlas",
+      "description": "Explore cidades notáveis, capitais e municípios com fronteiras administrativas peculiares no GeoTrivia Atlas.",
+      "intro": "Cidades & Capitais examina metrópoles históricas, povoados fronteiriços e cidades com paradoxos municipais singulares."
     },
     "it": {
-      "title": "Città, Capitali e Borghi di Confine | GeoTrivia Atlas",
-      "description": "Esplora città singolari, capitali e borghi di confine divisi nel mondo su GeoTrivia Atlas.",
-      "intro": "Città e Capitali racconta metropoli storiche e villaggi di frontiera spezzati dove trattati e geografia modellano la vita quotidiana."
+      "title": "Città, Capitali e Paradossi Amministrativi | GeoTrivia Atlas",
+      "description": "Esplora città singolari, capitali e comuni dai confini amministrativi insoliti su GeoTrivia Atlas.",
+      "intro": "Città e Capitali racconta metropoli storiche, borghi di confine e città caratterizzate da curiosi paradossi municipali."
     },
     "nl": {
-      "title": "Steden, Hoofdsteden en Grensdorpen | GeoTrivia Atlas",
-      "description": "Ontdek bijzondere steden, hoofdsteden en verdeelde grensdorpen wereldwijd in de GeoTrivia Atlas.",
-      "intro": "Steden & Hoofdsteden belicht zowel historische metropolen als verdeelde grensdorpen waar verdragen en geografie het dagelijks leven bepalen."
+      "title": "Steden, Hoofdsteden en Bestuursraadsels | GeoTrivia Atlas",
+      "description": "Ontdek bijzondere steden, hoofdsteden en plaatsen met opmerkelijke bestuursgrenzen wereldwijd in de GeoTrivia Atlas.",
+      "intro": "Steden & Hoofdsteden belicht zowel historische metropolen als steden met merkwaardige gemeentegrenzen en bestuurlijke raadsels."
     },
     "sv": {
-      "title": "Städer, Huvudstäder och Gränsorter | GeoTrivia Atlas",
-      "description": "Utforska anmärkningsvärda städer, huvudstäder och delade gränsbyar runt om i världen på GeoTrivia Atlas.",
-      "intro": "Städer & Huvudstäder skildrar både historiska metropoler och delade gränsorter där fördrag och geografi formar vardagen."
+      "title": "Städer, Huvudstäder och Kommunala Paradoxer | GeoTrivia Atlas",
+      "description": "Utforska anmärkningsvärda städer, huvudstäder och orter med ovanliga förvaltningsgränser på GeoTrivia Atlas.",
+      "intro": "Städer & Huvudstäder skildrar både historiska metropoler och orter präglade av särpräglade kommunala gränser."
     },
     "tr": {
-      "title": "Şehirler, Başkentler ve Sınır Yerleşimleri | GeoTrivia Atlas",
-      "description": "GeoTrivia Atlas'ta dünyanın dört bir yanındaki dikkat çekici şehirleri, başkentleri ve bölünmüş sınır kasabalarını keşfedin.",
-      "intro": "Şehirler ve Başkentler, tarihi metropollerin yanı sıra antlaşmaların ve coğrafyanın ikiye böldüğü sınır yerleşimlerini inceler."
+      "title": "Şehirler, Başkentler ve İdari Paradokslar | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta dünyanın dört bir yanındaki dikkat çekici şehirleri, başkentleri ve sıra dışı idari sınırları keşfedin.",
+      "intro": "Şehirler ve Başkentler, tarihi metropollerin yanı sıra sınırların ve idari paradoksların şekillendirdiği yerleşimleri inceler."
     },
     "ar": {
-      "title": "المدن والعواصم والبلدات الحدودية | أطلس جيو تريفيا",
-      "description": "استكشف المدن والعواصم والبلدات الحدودية الفريدة حول العالم وتاريخها الجغرافي عبر أطلس جيو تريفيا.",
-      "intro": "تجمع فئة المدن والعواصم بين الحواضر الكبرى والقرى الحدودية المنقسمة التي تكشف كيف تشكل الجغرافيا والسياسة حياة المجتمعات البشرية."
+      "title": "المدن والعواصم والبلدات الفريدة | أطلس جيو تريفيا",
+      "description": "استكشف المدن والعواصم والبلدات الحدودية والإدارية الفريدة حول العالم عبر أطلس جيو تريفيا.",
+      "intro": "تجمع فئة المدن والعواصم بين الحواضر الكبرى والبلدات ذات المفارقات الإدارية التي تكشف كيف تشكل الجغرافيا والتاريخ حياة المجتمعات."
     }
   },
   "poland": {
     "slug": "poland",
-    "name": "poland",
-    "category": "world-landmarks",
+    "name": "Poland",
+    "category": "cities-and-capitals",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
     "focusKeywords": [
-      "poland",
       "poland geography",
-      "poland world exploration",
-      "poland field dispatches",
-      "Atlas poland"
+      "polish towns",
+      "central europe",
+      "polish history"
     ],
-    "updatedAt": "2026-09-24T03:39:40.336Z",
+    "updatedAt": "2026-11-30T17:19:58.781Z",
     "en": {
-      "title": "poland — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under poland.",
-      "intro": "Welcome to the poland thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+      "title": "Poland Geography and Historic Towns | GeoTrivia Atlas",
+      "description": "Discover Poland's Baltic plains, medieval brick towns, and complex administrative geography on GeoTrivia Atlas.",
+      "intro": "Stretching from the Baltic coast to the Carpathian Mountains, Poland preserves fortified medieval towns and centuries of shifting European borders."
     },
     "es": {
-      "title": "poland — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo poland.",
-      "intro": "Bienvenido al archivo temático de poland en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+      "title": "Geografía de Polonia y Ciudades Históricas | GeoTrivia Atlas",
+      "description": "Descubra la geografía de Polonia, sus ciudades medievales de ladrillo e historia fronteriza en GeoTrivia Atlas.",
+      "intro": "Extendida desde el mar Báltico hasta los Cárpatos, Polonia conserva villas medievales amuralladas y siglos de fronteras cambiantes."
     },
     "fr": {
-      "title": "poland — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous poland.",
-      "intro": "Bienvenue dans le dossier thématique poland du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+      "title": "Pologne : Géographie et Villes Historiques | GeoTrivia Atlas",
+      "description": "Découvrez la géographie de la Pologne, ses villes médiévales en brique et son histoire frontalière sur GeoTrivia Atlas.",
+      "intro": "Étirée de la Baltique aux Carpates, la Pologne préserve des cités médiévales fortifiées et des siècles de frontières mouvantes."
     },
     "de": {
-      "title": "poland — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu poland.",
-      "intro": "Willkommen im Themenarchiv zu poland im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+      "title": "Polen: Geografie und Historische Städte | GeoTrivia Atlas",
+      "description": "Entdecken Sie Polens Geografie, mittelalterliche Backsteinstädte und wechselvolle Grenzgeschichte im GeoTrivia Atlas.",
+      "intro": "Polen erstreckt sich von der Ostseeküste bis zu den Karpaten und vereint mittelalterliche Handelsstädte mit einer vielschichtigen Grenzgeschichte."
     },
     "pt": {
-      "title": "poland — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em poland.",
-      "intro": "Bem-vindo ao arquivo temático de poland no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+      "title": "Polônia: Geografia e Cidades Históricas | GeoTrivia Atlas",
+      "description": "Descubra a geografia da Polônia, suas cidades medievais de tijolos e história fronteiriça no GeoTrivia Atlas.",
+      "intro": "Estendendo-se do Mar Báltico aos Cárpatos, a Polônia preserva cidades medievais fortificadas e séculos de fronteiras europeias mutáveis."
     },
     "it": {
-      "title": "poland — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a poland.",
-      "intro": "Benvenuto nell'archivio tematico di poland su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+      "title": "Polonia: Geografia e Città Storiche | GeoTrivia Atlas",
+      "description": "Scopri la geografia della Polonia, le sue città medievali in mattoni e la storia dei confini su GeoTrivia Atlas.",
+      "intro": "Estesa dal Mar Baltico ai Carpazi, la Polonia custodisce borghi medievali fortificati e secoli di confini europei mutevoli."
     },
     "nl": {
-      "title": "poland — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over poland.",
-      "intro": "Welkom in het thematische archief over poland in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+      "title": "Polen: Geografie en Historische Steden | GeoTrivia Atlas",
+      "description": "Ontdek de geografie van Polen, middeleeuwse baksteensteden en grensgeschiedenis in de GeoTrivia Atlas.",
+      "intro": "Polen strekt zich uit van de Oostzee tot de Karpaten en herbergt ommuurde middeleeuwse steden gevormd door verschuivende grenzen."
     },
     "sv": {
-      "title": "poland — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om poland.",
-      "intro": "Välkommen till temaarkivet för poland i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+      "title": "Polens Geografi och Historiska Städer | GeoTrivia Atlas",
+      "description": "Upptäck Polens geografi, medeltida tegelstäder och skiftande gränshistoria på GeoTrivia Atlas.",
+      "intro": "Polen sträcker sig från Östersjökusten till Karpaterna och rymmer befästa medeltidsstäder formade av Europas gränsförändringar."
     },
     "tr": {
-      "title": "poland — Coğrafi Arşiv ve Saha Raporları",
-      "description": "poland kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas poland tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+      "title": "Polonya Coğrafyası ve Tarihi Şehirler | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta Polonya'nın coğrafyasını, ortaçağ tuğla kentlerini ve sınır tarihini keşfedin.",
+      "intro": "Baltık kıyılarından Karpatlar'a uzanan Polonya, surlarla çevrili ortaçağ kasabalarını ve değişen Avrupa sınırlarının izlerini korur."
     },
     "ar": {
-      "title": "poland — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت poland في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع poland ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+      "title": "بولندا: الجغرافيا والمدن التاريخية | أطلس جيو تريفيا",
+      "description": "اكتشف جغرافيا بولندا ومدنها القروسطية وتاريخ حدودها المتغيرة في وسط أوروبا عبر أطلس جيو تريفيا.",
+      "intro": "تمتد بولندا عبر سهول وسط أوروبا من سواحل البلطيق إلى جبال الكاربات، حافظةً مدناً محصنة وتاريخاً غنياً بتحولات الحدود."
     }
   },
   "medieval-history": {
@@ -24413,6 +24415,197 @@
       "title": "albanian-history — الأرشيف الجغرافي والتقارير الاستكشافية",
       "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت albanian-history في أطلس جيو تريفيا.",
       "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع albanian-history ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+    }
+  },
+  "pomerania": {
+    "slug": "pomerania",
+    "name": "Pomerania",
+    "category": "cities-and-capitals",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
+    "focusKeywords": [
+      "pomerania",
+      "baltic coast",
+      "west pomeranian",
+      "griffin dukes"
+    ],
+    "updatedAt": "2026-11-30T17:20:03.097Z",
+    "en": {
+      "title": "Pomerania Geography and Baltic History | GeoTrivia Atlas",
+      "description": "Explore the historic Baltic region of Pomerania, its medieval fortified towns, and shifting European frontiers on GeoTrivia Atlas.",
+      "intro": "Bordering the southern Baltic Sea, Pomerania links Hanseatic ports, Brick Gothic churches, and centuries of contested ducal territories."
+    },
+    "es": {
+      "title": "Pomerania: Geografía e Historia Báltica | GeoTrivia Atlas",
+      "description": "Explore la región báltica de Pomerania, sus villas medievales fortificadas y fronteras cambiantes en GeoTrivia Atlas.",
+      "intro": "Bañada por el mar Báltico, Pomerania reúne puertos hanseáticos, iglesias góticas de ladrillo y antiguos ducados fronterizos."
+    },
+    "fr": {
+      "title": "Poméranie : Géographie et Histoire Baltique | GeoTrivia Atlas",
+      "description": "Explorez la région baltique de Poméranie, ses bourgs fortifiés médiévaux et ses frontières mouvantes sur GeoTrivia Atlas.",
+      "intro": "Bordant le sud de la mer Baltique, la Poméranie réunit ports hanséatiques, églises gothiques en brique et anciens duchés disputés."
+    },
+    "de": {
+      "title": "Pommern: Geografie und Ostseegeschichte | GeoTrivia Atlas",
+      "description": "Entdecken Sie die historische Region Pommern an der Ostsee, ihre Hansestädte und wechselvolle Geschichte im GeoTrivia Atlas.",
+      "intro": "Pommern erstreckt sich entlang der südlichen Ostseeküste und verbindet mittelalterliche Backsteingotik mit einer bewegten deutsch-polnischen Geschichte."
+    },
+    "pt": {
+      "title": "Pomerânia: Geografia e História Báltica | GeoTrivia Atlas",
+      "description": "Explore a região báltica da Pomerânia, suas cidades medievais fortificadas e fronteiras históricas no GeoTrivia Atlas.",
+      "intro": "Banhada pelo sul do Mar Báltico, a Pomerânia reúne portos hanseáticos, igrejas góticas de tijolos e antigos ducados disputados."
+    },
+    "it": {
+      "title": "Pomerania: Geografia e Storia Baltica | GeoTrivia Atlas",
+      "description": "Esplora la regione baltica della Pomerania, i borghi fortificati medievali e i confini mutevoli su GeoTrivia Atlas.",
+      "intro": "Affacciata sul Mar Baltico meridionale, la Pomerania unisce porti anseatici, chiese gotiche in mattoni e antichi ducati contesi."
+    },
+    "nl": {
+      "title": "Pommeren: Geografie en Baltische Geschiedenis | GeoTrivia Atlas",
+      "description": "Ontdek de Baltische regio Pommeren, zijn middeleeuwse vestingsteden en grensgeschiedenis in de GeoTrivia Atlas.",
+      "intro": "Langs de zuidelijke Oostzee verbindt Pommeren Hanzesteden, baksteengotische kerken en eeuwenoude hertogelijke grensgebieden."
+    },
+    "sv": {
+      "title": "Pommerns Geografi och Östersjöhistoria | GeoTrivia Atlas",
+      "description": "Utforska den historiska Östersjöregionen Pommern, dess medeltida städer och skiftande gränser på GeoTrivia Atlas.",
+      "intro": "Vid södra Östersjön förenar Pommern hansastäder, tegelgotiska kyrkor och århundraden av omstridda hertigdömen."
+    },
+    "tr": {
+      "title": "Pomeranya Coğrafyası ve Baltık Tarihi | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta Baltık kıyısındaki tarihi Pomeranya bölgesini, ortaçağ kalelerini ve değişen sınırlarını keşfedin.",
+      "intro": "Güney Baltık Denizi boyunca uzanan Pomeranya, Hansa limanlarını, tuğla Gotik kiliseleri ve tarihi düklük topraklarını bir araya getirir."
+    },
+    "ar": {
+      "title": "بوميرانيا: الجغرافيا والتاريخ البلطيقي | أطلس جيو تريفيا",
+      "description": "استكشف إقليم بوميرانيا التاريخي على ساحل بحر البلطيق ومدنه المحصنة وتاريخه المشترك عبر أطلس جيو تريفيا.",
+      "intro": "يمتد إقليم بوميرانيا على طول الشواطئ الجنوبية لبحر البلطيق، جامعاً بين الموانئ الهانزية والقلاع الدوقية والأنهار الساحلية."
+    }
+  },
+  "administrative-paradox": {
+    "slug": "administrative-paradox",
+    "name": "Administrative Paradox",
+    "category": "cities-and-capitals",
+    "aiCurated": true,
+    "curatedBy": "spark-account-mrib1s",
+    "focusKeywords": [
+      "administrative paradox",
+      "municipal enclaves",
+      "gmina seat",
+      "border anomalies"
+    ],
+    "updatedAt": "2026-11-30T17:20:03.589Z",
+    "en": {
+      "title": "Administrative Paradoxes and Municipal Quirks | GeoTrivia Atlas",
+      "description": "Explore administrative paradoxes, extraterritorial municipal seats, and quirky political boundaries worldwide on GeoTrivia Atlas.",
+      "intro": "Administrative paradoxes spotlight the quirks of political geography, from towns governing rural districts they legally sit outside to split jurisdictions."
+    },
+    "es": {
+      "title": "Paradojas Administrativas y Límites Insólitos | GeoTrivia Atlas",
+      "description": "Explore paradojas administrativas, sedes municipales extraterritoriales y límites políticos insólitos en GeoTrivia Atlas.",
+      "intro": "Las paradojas administrativas revelan curiosidades de la geografía política, como ciudades que gobiernan municipios a los que no pertenecen."
+    },
+    "fr": {
+      "title": "Paradoxes Administratifs et Frontières Insolites | GeoTrivia Atlas",
+      "description": "Explorez les paradoxes administratifs, chefs-lieux extraterritoriaux et curiosités municipales sur GeoTrivia Atlas.",
+      "intro": "Les paradoxes administratifs mettent en lumière des singularités politiques, telles que des villes administrant des communes dont elles sont exclues."
+    },
+    "de": {
+      "title": "Administrative Paradoxa und Kuriose Grenzen | GeoTrivia Atlas",
+      "description": "Entdecken Sie administrative Paradoxa, exklavierte Verwaltungssitze und kuriose Gemeindegrenzen weltweit im GeoTrivia Atlas.",
+      "intro": "Administrative Paradoxa zeigen verblüffende Eigenheiten politischer Landkarten, etwa Städte, die Landkreise verwalten, ohne selbst dazuzugehören."
+    },
+    "pt": {
+      "title": "Paradoxos Administrativos e Limites Curiosos | GeoTrivia Atlas",
+      "description": "Explore paradoxos administrativos, sedes municipais externas e limites políticos curiosos no GeoTrivia Atlas.",
+      "intro": "Os paradoxos administrativos revelam peculiaridades da geografia política, como cidades que governam municípios dos quais não fazem parte."
+    },
+    "it": {
+      "title": "Paradossi Amministrativi e Confini Insoliti | GeoTrivia Atlas",
+      "description": "Esplora paradossi amministrativi, capoluoghi extraterritoriali e confini municipali insoliti su GeoTrivia Atlas.",
+      "intro": "I paradossi amministrativi svelano le stranezze della geografia politica, tra città che governano distretti esterni al proprio territorio."
+    },
+    "nl": {
+      "title": "Bestuurlijke Paradoxen en Gemeentegrenzen | GeoTrivia Atlas",
+      "description": "Ontdek bestuurlijke paradoxen, buitengelegen bestuurscentra en merkwaardige gemeentegrenzen in de GeoTrivia Atlas.",
+      "intro": "Bestuurlijke paradoxen tonen eigenaardigheden op de politieke kaart, zoals steden die plattelandsgemeenten besturen zonder er deel van uit te maken."
+    },
+    "sv": {
+      "title": "Administrativa Paradoxer och Kommungränser | GeoTrivia Atlas",
+      "description": "Utforska administrativa paradoxer, utomliggande centralorter och säregna kommungränser på GeoTrivia Atlas.",
+      "intro": "Administrativa paradoxer belyser märkligheter i politisk geografi, som städer som styr landsbygdskommuner de själva står utanför."
+    },
+    "tr": {
+      "title": "İdari Paradokslar ve Sınır Tuhaflıkları | GeoTrivia Atlas",
+      "description": "GeoTrivia Atlas'ta idari paradoksları, sınır dışı yönetim merkezlerini ve ilginç belediye sınırlarını keşfedin.",
+      "intro": "İdari paradokslar, yasal olarak parçası olmadıkları kırsal bölgeleri yöneten kasabalar gibi siyasi coğrafya tuhaflıklarını ortaya koyar."
+    },
+    "ar": {
+      "title": "المفارقات الإدارية والحدود الغريبة | أطلس جيو تريفيا",
+      "description": "استكشف المفارقات الإدارية والبلدات التي تحكم مناطق لا تنتمي إليها أو تخضع لقوانين حدودية غريبة عبر أطلس جيو تريفيا.",
+      "intro": "تكشف المفارقات الإدارية عن غرائب التقسيمات السياسية، من عواصم تقع خارج أقاليمها إلى بلديات منفصلة تحكم القرى المحيطة بها."
+    }
+  },
+  "mosque": {
+    "slug": "mosque",
+    "name": "mosque",
+    "category": "World Landmarks",
+    "focusKeywords": [
+      "mosque",
+      "mosque geography",
+      "mosque world exploration",
+      "mosque field dispatches",
+      "Atlas mosque"
+    ],
+    "updatedAt": "2026-12-01T15:35:14.260Z",
+    "en": {
+      "title": "mosque — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under mosque.",
+      "intro": "Welcome to the mosque thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
+    },
+    "es": {
+      "title": "mosque — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo mosque.",
+      "intro": "Bienvenido al archivo temático de mosque en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
+    },
+    "fr": {
+      "title": "mosque — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous mosque.",
+      "intro": "Bienvenue dans le dossier thématique mosque du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
+    },
+    "de": {
+      "title": "mosque — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu mosque.",
+      "intro": "Willkommen im Themenarchiv zu mosque im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
+    },
+    "pt": {
+      "title": "mosque — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em mosque.",
+      "intro": "Bem-vindo ao arquivo temático de mosque no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
+    },
+    "it": {
+      "title": "mosque — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a mosque.",
+      "intro": "Benvenuto nell'archivio tematico di mosque su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
+    },
+    "nl": {
+      "title": "mosque — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over mosque.",
+      "intro": "Welkom in het thematische archief over mosque in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
+    },
+    "sv": {
+      "title": "mosque — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om mosque.",
+      "intro": "Välkommen till temaarkivet för mosque i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
+    },
+    "tr": {
+      "title": "mosque — Coğrafi Arşiv ve Saha Raporları",
+      "description": "mosque kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas mosque tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
+    },
+    "ar": {
+      "title": "mosque — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت mosque في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع mosque ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
     }
   }
 }
