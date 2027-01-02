@@ -12598,70 +12598,64 @@
   "central-europe": {
     "slug": "central-europe",
     "name": "Central Europe",
-    "category": "extremes",
-    "aiCurated": true,
-    "curatedBy": "gemini-spark",
+    "category": "world-landmarks",
     "focusKeywords": [
+      "Central Europe",
       "Central Europe geography",
-      "Carpathian basin",
-      "European borderlands",
-      "historic crossroads"
+      "Central Europe world exploration",
+      "Central Europe field dispatches",
+      "Atlas Central Europe"
     ],
-    "updatedAt": "2026-12-31T05:23:36.344Z",
+    "updatedAt": "2026-09-20T23:48:59.397Z",
     "en": {
-      "title": "Central Europe | Borders, Rivers & History — GeoTrivia Atlas",
-      "description": "Explore Central Europe's shifting borders, river corridors, mountain basins, and multilingual communities across centuries of history.",
-      "intro": "Central Europe sits at a natural hinge between rugged mountain chains, broad alluvial plains, and navigable river valleys. Over centuries, that geography turned the region into a proving ground for shifting empires and multilingual borderlands.\n\nThese essays trace the river towns, historic castles, and archaeological strata where Hungarian, Slavic, and Habsburg legacies overlap on today's map."
+      "title": "Central Europe — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under Central Europe.",
+      "intro": "Welcome to the Central Europe thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
     },
     "es": {
-      "title": "Europa Central | Fronteras, ríos e historia — Atlas",
-      "description": "Explora las fronteras cambiantes, corredores fluviales, cuencas y comunidades multilingües de Europa Central a través de la historia.",
-      "intro": "Europa Central ocupa una bisagra natural entre cadenas montañosas, llanuras aluviales y valles fluviales navegables. Esa geografía convirtió la región durante siglos en un escenario de imperios cambiantes y fronteras multilingües.\n\nEstos ensayos recorren pueblos ribereños, castillos históricos y yacimientos arqueológicos donde se entrecruzan herencias húngaras, eslavas y habsburgas."
+      "title": "Central Europe — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo Central Europe.",
+      "intro": "Bienvenido al archivo temático de Central Europe en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
     },
     "fr": {
-      "title": "Europe centrale | Frontières, fleuves et histoire — Atlas",
-      "description": "Explorez les frontières mouvantes, les couloirs fluviaux et les communautés multilingues d'Europe centrale au fil des siècles.",
-      "intro": "L'Europe centrale occupe une charnière naturelle entre massifs montagneux, plaines alluviales et vallées fluviales. Cette géographie en a fait durant des siècles un carrefour d'empires mouvants et de régions frontalières multilingues.\n\nCes articles suivent les villages riverains, les châteaux historiques et les sites archéologiques où s'entrecroisent les héritages hongrois, slave et habsbourgeois."
+      "title": "Central Europe — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous Central Europe.",
+      "intro": "Bienvenue dans le dossier thématique Central Europe du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
     },
     "de": {
-      "title": "Mitteleuropa | Grenzen, Flüsse und Geschichte — Atlas",
-      "description": "Erkunden Sie die Geografie Mitteleuropas, seine wechselnden Grenzen, historischen Flussläufe und mehrsprachigen Kulturräume.",
-      "intro": "Mitteleuropa bildet seit Jahrhunderten eine natürliche Schnittstelle zwischen Gebirgen, weiten Ebenen und großen Flusskorridoren. Diese Lage prägte wechselnde Staatsgrenzen, Wanderungsbewegungen und vielschichtige Identitäten.\n\nDieser Themenbereich porträtiert Grenzorte, Flusstäler und archäologische Stätten, in denen ungarische, slawische und habsburgische Geschichte bis heute sichtbar bleibt."
+      "title": "Central Europe — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu Central Europe.",
+      "intro": "Willkommen im Themenarchiv zu Central Europe im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
     },
     "pt": {
-      "title": "Europa Central | Fronteiras, rios e história — Atlas",
-      "description": "Explore as fronteiras cambiantes, corredores fluviais e comunidades multilíngues da Europa Central ao longo da história.",
-      "intro": "A Europa Central ocupa uma posição estratégica entre cadeias montanhosas, planícies aluviais e vales fluviais. Essa geografia transformou a região em um ponto de encontro de impérios e fronteiras multilíngues.\n\nEstes ensaios percorrem vilas ribeirinhas, castelos históricos e sítios arqueológicos onde se cruzam heranças húngaras, eslavas e habsburgas."
+      "title": "Central Europe — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em Central Europe.",
+      "intro": "Bem-vindo ao arquivo temático de Central Europe no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
     },
     "it": {
-      "title": "Europa centrale | Confini, fiumi e storia — Atlas",
-      "description": "Esplora i confini mutevoli, i corridoi fluviali e le comunità multilingue dell'Europa centrale attraverso secoli di storia.",
-      "intro": "L'Europa centrale occupa uno snodo naturale tra catene montuose, pianure alluvionali e valli fluviali. Per secoli questa geografia ha reso la regione un crocevia di imperi e terre di confine plurilingue.\n\nQuesti saggi seguono borghi fluviali, castelli storici e siti archeologici in cui si sovrappongono eredità ungheresi, slave e asburgiche."
+      "title": "Central Europe — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a Central Europe.",
+      "intro": "Benvenuto nell'archivio tematico di Central Europe su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
     },
     "nl": {
-      "title": "Centraal-Europa | Grenzen, rivieren en geschiedenis — Atlas",
-      "description": "Verken de verschuivende grenzen, riviercorridors en meertalige gemeenschappen van Centraal-Europa door de eeuwen heen.",
-      "intro": "Centraal-Europa vormt een natuurlijk scharnierpunt tussen bergketens, brede riviervlakten en bevaarbare dalen. Die ligging maakte de regio eeuwenlang tot een kruispunt van rijken en meertalige grensgebieden.\n\nDeze verhalen volgen rivierdorpen, kastelen en archeologische vindplaatsen waar Hongaarse, Slavische en Habsburgse invloeden samenkomen."
+      "title": "Central Europe — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over Central Europe.",
+      "intro": "Welkom in het thematische archief over Central Europe in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
     },
     "sv": {
-      "title": "Centraleuropa | Gränser, floder och historia — Atlas",
-      "description": "Utforska Centraleuropas föränderliga gränser, flodkorridorer och flerspråkiga samhällen genom århundradena.",
-      "intro": "Centraleuropa utgör en naturlig länk mellan bergskedjor, breda flodslätter och farbara dalar. Under århundraden gjorde denna geografi regionen till en mötesplats för imperier och flerspråkiga gränsland.\n\nDessa essäer följer flodbyar, historiska borgar och arkeologiska lager där ungerskt, slaviskt och habsburgskt arv möts."
+      "title": "Central Europe — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om Central Europe.",
+      "intro": "Välkommen till temaarkivet för Central Europe i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
     },
     "tr": {
-      "title": "Orta Avrupa | Sınırlar, Nehirler ve Tarih — Atlas",
-      "description": "Orta Avrupa'nın değişen sınırlarını, nehir koridorlarını ve çok dilli sınır topluluklarını yüzyıllar boyunca keşfedin.",
-      "intro": "Orta Avrupa, sarp dağ zincirleri ile geniş alüvyon ovaları ve nehir vadileri arasında doğal bir geçiş noktasıdır. Bu coğrafya bölgeyi yüzyıllar boyunca değişen imparatorlukların ve çok dilli sınır topluluklarının buluşma alanı haline getirmiştir.\n\nBu makaleler Macar, Slav ve Habsburg miraslarının kesiştiği nehir kasabalarını, tarihi kaleleri ve arkeolojik katmanları inceler."
-    },
-    "vi": {
-      "title": "Central Europe | Borders, Rivers & History — GeoTrivia Atlas",
-      "description": "Explore Central Europe's shifting borders, river corridors, mountain basins, and multilingual communities across centuries of history.",
-      "intro": "Central Europe sits at a natural hinge between rugged mountain chains, broad alluvial plains, and navigable river valleys. Over centuries, that geography turned the region into a proving ground for shifting empires and multilingual borderlands.\n\nThese essays trace the river towns, historic castles, and archaeological strata where Hungarian, Slavic, and Habsburg legacies overlap on today's map."
+      "title": "Central Europe — Coğrafi Arşiv ve Saha Raporları",
+      "description": "Central Europe kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas Central Europe tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
     },
     "ar": {
-      "title": "وسط أوروبا | الحدود والتاريخ والجغرافيا — أطلس الجغرافيا",
-      "description": "استكشف جغرافيا وسط أوروبا وحدودها المتغيرة وأنهارها التاريخية ومناطق التقاء الثقافات واللغات عبر القرون.",
-      "intro": "تقع وسط أوروبا عند مفترق طرق طبيعي بين الجبال والسهول الواسعة والأنهار الصالحة للملاحة. وقد جعل هذا الموقع منها ساحة دائمة لتحولات الحدود والهجرات وتعدد الهويات اللغوية.\n\nيتتبع هذا القسم البلدات الحدودية والأحواض النهرية والمواقع الأثرية التي تحفظ طبقات من التاريخ المجري والسلافي والهابسبورغي."
+      "title": "Central Europe — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت Central Europe في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع Central Europe ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
     }
   },
   "harbor-city": {
@@ -16510,70 +16504,64 @@
   "archaeology": {
     "slug": "archaeology",
     "name": "Archaeology",
-    "category": "extremes",
-    "aiCurated": true,
-    "curatedBy": "gemini-spark",
+    "category": "world-landmarks",
     "focusKeywords": [
-      "archaeology sites",
-      "river valley settlements",
-      "prehistoric layers",
-      "European archaeology"
+      "Archaeology",
+      "Archaeology geography",
+      "Archaeology world exploration",
+      "Archaeology field dispatches",
+      "Atlas Archaeology"
     ],
-    "updatedAt": "2026-12-31T05:23:53.239Z",
+    "updatedAt": "2026-09-24T03:39:40.336Z",
     "en": {
-      "title": "Archaeology | Buried Sites & Ancient Strata — GeoTrivia Atlas",
-      "description": "Explore archaeological sites and buried settlement layers revealing how ancient cultures followed rivers, passes, and fertile plains.",
-      "intro": "River basins and lowland dunes preserve remarkably dense timelines of human habitation. Because fresh water and trade corridors drew repeated settlement, archaeologists frequently uncover millennia of overlapping strata beneath modest modern villages.\n\nThis hub documents excavated mounds, prehistoric hearths, early graves, and demolished fortifications anchored in physical geography."
+      "title": "Archaeology — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under Archaeology.",
+      "intro": "Welcome to the Archaeology thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
     },
     "es": {
-      "title": "Arqueología | Yacimientos y estratos antiguos — Atlas",
-      "description": "Explora yacimientos arqueológicos y capas de asentamiento enterradas que muestran cómo las culturas antiguas siguieron ríos y llanuras fértiles.",
-      "intro": "Las cuencas fluviales y las dunas de las tierras bajas conservan secuencias muy densas de ocupación humana. El agua dulce y las rutas comerciales atrajeron asentamientos sucesivos que dejaron estratos superpuestos bajo pueblos actuales.\n\nEste espacio documenta túmulos, hogares prehistóricos, sepulturas antiguas y fortalezas demolidas desde una perspectiva geográfica."
+      "title": "Archaeology — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo Archaeology.",
+      "intro": "Bienvenido al archivo temático de Archaeology en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
     },
     "fr": {
-      "title": "Archéologie | Sites enfouis et strates anciennes — Atlas",
-      "description": "Explorez des sites archéologiques et des strates enfouies révélant comment les civilisations anciennes ont suivi fleuves et plaines fertiles.",
-      "intro": "Les bassins fluviaux et les plaines alluviales conservent des archives remarquables de l'occupation humaine. L'eau douce et les couloirs d'échange ont attiré des populations successives qui ont superposé leurs traces au fil des millénaires.\n\nCette rubrique documente tumulus, foyers préhistoriques, sépultures anciennes et forteresses rasées à travers le prisme de la géographie."
+      "title": "Archaeology — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous Archaeology.",
+      "intro": "Bienvenue dans le dossier thématique Archaeology du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
     },
     "de": {
-      "title": "Archäologie | Fundstätten und Siedlungsschichten — Atlas",
-      "description": "Entdecken Sie archäologische Fundstätten und begrabene Siedlungsschichten, die zeigen, wie frühe Kulturen Flusstäler nutzten.",
-      "intro": "Flussebenen und Sanddünen bewahren oft ein präzises Archiv menschlicher Besiedlung über Jahrtausende. Diese Rubrik widmet sich archäologischen Stätten, in denen Schichten von der Steinzeit bis zum Mittelalter übereinanderliegen.\n\nVon prähistorischen Werkzeugen und Grabhügeln bis zu geschleiften Festungen verknüpfen unsere Reportagen Geografie mit materieller Geschichte."
+      "title": "Archaeology — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu Archaeology.",
+      "intro": "Willkommen im Themenarchiv zu Archaeology im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
     },
     "pt": {
-      "title": "Arqueologia | Sítios e camadas antigas — Atlas",
-      "description": "Explore sítios arqueológicos e camadas soterradas que revelam como culturas antigas seguiram rios e planícies férteis ao longo do tempo.",
-      "intro": "Bacias fluviais e planícies baixas preservam sequências densas de ocupação humana. Água doce e rotas comerciais atraíram assentamentos sucessivos que deixaram camadas sobrepostas sob vilas atuais.\n\nEste espaço documenta túmulos, vestígios pré-históricos, sepulturas antigas e fortificações demolidas sob uma ótica geográfica."
+      "title": "Archaeology — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em Archaeology.",
+      "intro": "Bem-vindo ao arquivo temático de Archaeology no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
     },
     "it": {
-      "title": "Archeologia | Siti sepolti e strati antichi — Atlas",
-      "description": "Esplora siti archeologici e strati sepolti che mostrano come le antiche civiltà abbiano seguito fiumi, guadi e pianure fertili.",
-      "intro": "I bacini fluviali e le pianure alluvionali conservano sequenze stratigrafiche straordinariamente ricche di presenza umana. Acqua dolce e rotte commerciali hanno favorito insediamenti continui sotto piccoli centri moderni.\n\nQuesta raccolta documenta tumuli, focolari preistorici, sepolture antiche e fortificazioni demolite lette attraverso la geografia."
+      "title": "Archaeology — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a Archaeology.",
+      "intro": "Benvenuto nell'archivio tematico di Archaeology su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
     },
     "nl": {
-      "title": "Archeologie | Vindplaatsen en oude lagen — Atlas",
-      "description": "Verken archeologische vindplaatsen en begraven nederzettingslagen die tonen hoe vroege culturen rivieren en vruchtbare vlakten volgden.",
-      "intro": "Rivierbekkens en laagvlakten bewaren vaak een opvallend dichte tijdlijn van menselijke bewoning. Zoet water en handelsroutes trokken steeds nieuwe bewoners aan, waardoor duizenden jaren geschiedenis onder moderne dorpen liggen.\n\nDeze hub belicht opgegraven grafheuvels, prehistorische haarden, graven en gesloopte vestingen in hun geografische context."
+      "title": "Archaeology — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over Archaeology.",
+      "intro": "Welkom in het thematische archief over Archaeology in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
     },
     "sv": {
-      "title": "Arkeologi | Fyndplatser och forntida lager — Atlas",
-      "description": "Utforska arkeologiska fyndplatser och begravda bosättningslager som visar hur tidiga kulturer följde floder och bördiga slätter.",
-      "intro": "Flodbäcken och låglänta slätter bevarar ofta täta tidslinjer av mänsklig bosättning. Sötvatten och handelsleder lockade generation efter generation att bygga vidare på samma platser.\n\nDen här samlingen dokumenterar gravhögar, förhistoriska härdar, tidiga gravar och raserade fästningar i sitt geografiska sammanhang."
+      "title": "Archaeology — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om Archaeology.",
+      "intro": "Välkommen till temaarkivet för Archaeology i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
     },
     "tr": {
-      "title": "Arkeoloji | Antik Alanlar ve Katmanlar — Atlas",
-      "description": "Eski uygarlıkların nehir vadilerini ve verimli ovaları nasıl izlediğini gösteren arkeolojik alanları ve gömülü katmanları keşfedin.",
-      "intro": "Nehir havzaları ve alçak ovalar, insan yerleşiminin binlerce yıllık katmanlarını yoğun biçimde korur. Tatlı su ve ticaret yolları, modern köylerin altında üst üste biriken yerleşim izleri yaratmıştır.\n\nBu bölüm tümülüsleri, tarihöncesi ocak kalıntılarını, erken dönem mezarlarını ve yıkılmış kaleleri coğrafi bağlamlarıyla belgeler."
-    },
-    "vi": {
-      "title": "Archaeology | Buried Sites & Ancient Strata — GeoTrivia Atlas",
-      "description": "Explore archaeological sites and buried settlement layers revealing how ancient cultures followed rivers, passes, and fertile plains.",
-      "intro": "River basins and lowland dunes preserve remarkably dense timelines of human habitation. Because fresh water and trade corridors drew repeated settlement, archaeologists frequently uncover millennia of overlapping strata beneath modest modern villages.\n\nThis hub documents excavated mounds, prehistoric hearths, early graves, and demolished fortifications anchored in physical geography."
+      "title": "Archaeology — Coğrafi Arşiv ve Saha Raporları",
+      "description": "Archaeology kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas Archaeology tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
     },
     "ar": {
-      "title": "علم الآثار | مواقع وطبقات الحضارات — أطلس الجغرافيا",
-      "description": "استكشف المواقع الأثرية والطبقات التاريخية المدفونة التي تكشف كيف سكنت الحضارات القديمة الأودية النهرية والسهول.",
-      "intro": "تحفظ التضاريس النهرية والسهول الرسوبية سجلاً مادياً دقيقاً لتعاقب الحضارات البشرية. يسلط هذا القسم الضوء على المواقع الأثرية التي تكشف عن الاستيطان المتواصل منذ العصور الحجرية حتى العصور الوسطى.\n\nمن الأدوات الصوانية وتلال الدفن إلى أساسات القلاع المهدمة، تربط مقالاتنا بين الجغرافيا الطبيعية والذاكرة المادية للمكان."
+      "title": "Archaeology — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت Archaeology في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع Archaeology ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
     }
   },
   "sinai": {
@@ -19789,755 +19777,208 @@
       "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع fortifications ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
     }
   },
-  "elevation-extremes": {
-    "slug": "elevation-extremes",
-    "name": "Elevation Extremes",
-    "category": "extremes",
-    "aiCurated": true,
-    "curatedBy": "gemini-spark",
+  "roman-empire": {
+    "slug": "roman-empire",
+    "name": "roman-empire",
+    "category": "Borders & Frontiers",
     "focusKeywords": [
-      "elevation extremes",
-      "lowest point by country",
-      "topographic records",
-      "altitude anomalies"
+      "roman-empire",
+      "roman-empire geography",
+      "roman-empire world exploration",
+      "roman-empire field dispatches",
+      "Atlas roman-empire"
     ],
-    "updatedAt": "2026-12-31T05:23:35.759Z",
+    "updatedAt": "2027-01-02T06:02:34.113Z",
     "en": {
-      "title": "Elevation Extremes | Lowest & Highest Points — GeoTrivia Atlas",
-      "description": "Discover the world's highest and lowest points, from mountain peaks to unexpected lowland floors shaping climate, transit, and history.",
-      "intro": "Sharp elevation contrasts often tell the most surprising stories in world geography. Whether inside landlocked mountain nations concealing low river basins or soaring plateaus cut by glacial valleys, altitude defines how water flows and where humans build.\n\nThis collection examines verified topographic extremes across continents, highlighting the geology, engineering, and historical routes anchored at Earth's highest and lowest floors."
+      "title": "roman-empire — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under roman-empire.",
+      "intro": "Welcome to the roman-empire thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
     },
     "es": {
-      "title": "Extremos de altitud | Puntos más bajos y altos del Atlas",
-      "description": "Descubre los puntos más altos y bajos del planeta y cómo los contrastes extremos de altitud moldean el clima, el transporte y la historia.",
-      "intro": "Los fuertes contrastes de altitud suelen revelar las historias más sorprendentes de la geografía mundial. Desde cuencas fluviales muy bajas en países montañosos hasta mesetas elevadas, esta sección documenta récords topográficos verificados.\n\nCada ensayo analiza las fuerzas geológicas e hídricas que originan estos extremos y su impacto en las rutas comerciales y los asentamientos humanos."
+      "title": "roman-empire — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo roman-empire.",
+      "intro": "Bienvenido al archivo temático de roman-empire en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
     },
     "fr": {
-      "title": "Extrêmes d'altitude | Points les plus bas et hauts — Atlas",
-      "description": "Découvrez les points les plus hauts et les plus bas du monde et l'impact des reliefs extrêmes sur le climat, les routes et l'histoire.",
-      "intro": "Les forts contrastes d'altitude révèlent souvent les histoires les plus inattendues de la géographie mondiale. Des bassins fluviaux très bas nichés dans des pays montagneux aux hauts plateaux, cette rubrique recense des records topographiques vérifiés.\n\nChaque essai étudie les forces géologiques et fluviales à l'origine de ces extrêmes ainsi que leurs conséquences sur les réseaux de transport et l'habitat humain."
+      "title": "roman-empire — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous roman-empire.",
+      "intro": "Bienvenue dans le dossier thématique roman-empire du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
     },
     "de": {
-      "title": "Höhenextreme | Tiefste und höchste Punkte im Atlas",
-      "description": "Entdecken Sie die höchsten und tiefsten Punkte der Welt und erfahren Sie, wie extreme Höhenunterschiede Klima und Besiedlung prägen.",
-      "intro": "Scharfe Höhenunterschiede erzählen oft die überraschendsten Geschichten der Geografie. Von unerwarteten Tiefpunkten inmitten gebirgiger Staaten bis zu hochgelegenen Becken dokumentiert diese Rubrik weltweite Rekorde.\n\nUnsere Analysen zeigen die geologischen und fluvialen Kräfte hinter diesen Extremen sowie ihren Einfluss auf Verkehr, Landwirtschaft und Siedlungsgeschichte."
+      "title": "roman-empire — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu roman-empire.",
+      "intro": "Willkommen im Themenarchiv zu roman-empire im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
     },
     "pt": {
-      "title": "Extremos de altitude | Pontos mais baixos e altos — Atlas",
-      "description": "Descubra os pontos mais altos e baixos do planeta e como contrastes extremos de altitude moldam clima, transporte e história.",
-      "intro": "Grandes contrastes de altitude costumam revelar as histórias mais inesperadas da geografia mundial. De bacias fluviais baixas em países montanhosos a planaltos elevados, esta coleção reúne recordes topográficos verificados.\n\nCada ensaio analisa os processos geológicos e hídricos por trás desses extremos e sua influência nas rotas e assentamentos humanos."
+      "title": "roman-empire — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em roman-empire.",
+      "intro": "Bem-vindo ao arquivo temático de roman-empire no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
     },
     "it": {
-      "title": "Estremi altimetrici | Punti più bassi e alti — Atlas",
-      "description": "Scopri i punti più alti e più bassi del pianeta e scopri come i forti dislivelli influenzino clima, trasporti e storia umana.",
-      "intro": "I forti contrasti altimetrici svelano spesso le storie più sorprendenti della geografia mondiale. Dai bacini fluviali molto bassi nei Paesi montuosi agli altopiani vertiginosi, questa sezione raccoglie record topografici verificati.\n\nOgni articolo analizza i processi geologici e idrici che generano tali estremi e il loro effetto sulle vie di comunicazione e sugli insediamenti."
+      "title": "roman-empire — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a roman-empire.",
+      "intro": "Benvenuto nell'archivio tematico di roman-empire su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
     },
     "nl": {
-      "title": "Hoogte-extremen | Laagste en hoogste punten — Atlas",
-      "description": "Ontdek de hoogste en laagste punten ter wereld en lees hoe extreme hoogteverschillen klimaat, infrastructuur en geschiedenis bepalen.",
-      "intro": "Grote hoogteverschillen leveren vaak de meest verrassende verhalen in de geografie op. Van onverwachte laagvlakten in bergachtige landen tot hoge bergplateaus verzamelt deze rubriek geverifieerde topografische records.\n\nOnze artikelen belichten de geologische en rivierkundige processen achter deze extremen en de gevolgen voor handel, vervoer en bewoning."
+      "title": "roman-empire — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over roman-empire.",
+      "intro": "Welkom in het thematische archief over roman-empire in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
     },
     "sv": {
-      "title": "Höjdextremer | Lägsta och högsta punkter — Atlas",
-      "description": "Upptäck världens högsta och lägsta punkter och hur extrema höjdskillnader styr klimat, transporter och mänsklig historia.",
-      "intro": "Skarpa höjdskillnader avslöjar ofta geografins mest oväntade berättelser. Från oväntat låga flodslätter i bergiga länder till höga platåer samlar den här avdelningen verifierade topografiska rekord.\n\nVarje artikel analyserar de geologiska och hydrologiska krafter som skapar dessa extremer och hur de påverkat handel och bosättning."
+      "title": "roman-empire — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om roman-empire.",
+      "intro": "Välkommen till temaarkivet för roman-empire i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
     },
     "tr": {
-      "title": "Rakım Uçları | En Alçak ve En Yüksek Noktalar — Atlas",
-      "description": "Dünyanın en yüksek ve en alçak noktalarını, aşırı rakım farklarının iklimi, ulaşımı ve tarihi nasıl şekillendirdiğini keşfedin.",
-      "intro": "Keskin rakım farkları çoğu zaman dünya coğrafyasının en şaşırtıcı öykülerini barındırır. Dağlık ülkelerin içindeki alçak nehir havzalarından yüksek platolara kadar bu bölüm doğrulanmış topografik rekorları belgeler.\n\nHer çalışma bu uç noktaları oluşturan jeolojik ve akarsu süreçlerini, ticaret yollarına ve yerleşim tarihine etkileriyle birlikte ele alır."
+      "title": "roman-empire — Coğrafi Arşiv ve Saha Raporları",
+      "description": "roman-empire kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas roman-empire tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
     },
     "vi": {
-      "title": "Elevation Extremes | Lowest & Highest Points — GeoTrivia Atlas",
-      "description": "Discover the world's highest and lowest points, from mountain peaks to unexpected lowland floors shaping climate, transit, and history.",
-      "intro": "Sharp elevation contrasts often tell the most surprising stories in world geography. Whether inside landlocked mountain nations concealing low river basins or soaring plateaus cut by glacial valleys, altitude defines how water flows and where humans build.\n\nThis collection examines verified topographic extremes across continents, highlighting the geology, engineering, and historical routes anchored at Earth's highest and lowest floors."
+      "title": "roman-empire — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
+      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề roman-empire.",
+      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề roman-empire trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
     },
     "ar": {
-      "title": "نقاط الارتفاع والانخفاض القصوى | أطلس الجغرافيا العالمية",
-      "description": "تعرف على أعلى وأدنى النقاط الجغرافية على سطح الأرض وكيف تشكل التباينات الحادة في الارتفاع المناخ والاستيطان البشري.",
-      "intro": "تكشف الفروق الحادة في الارتفاع عن قصص غير متوقعة في الجغرافيا العالمية. من الأخاديد الساحقة والسهول المنخفضة في قلب الدول الجبلية إلى الهضاب الشاهقة، يوثق هذا القسم أبرز الأرقام القياسية للارتفاع والانخفاض.\n\nتركز مقالاتنا على الآليات الجيولوجية والنهرية التي تصنع هذه التناقضات، وأثرها المباشر في الزراعة والمواصلات وتوزيع السكان عبر القارات."
+      "title": "roman-empire — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت roman-empire في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع roman-empire ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
     }
   },
-  "slovakia": {
-    "slug": "slovakia",
-    "name": "Slovakia",
-    "category": "extremes",
-    "aiCurated": true,
-    "curatedBy": "gemini-spark",
+  "women-s-history": {
+    "slug": "women-s-history",
+    "name": "women-s-history",
+    "category": "Borders & Frontiers",
     "focusKeywords": [
-      "Slovakia geography",
-      "Slovakia extremes",
-      "Carpathian mountains",
-      "Central Europe Atlas"
+      "women-s-history",
+      "women-s-history geography",
+      "women-s-history world exploration",
+      "women-s-history field dispatches",
+      "Atlas women-s-history"
     ],
-    "updatedAt": "2026-12-31T05:23:36.564Z",
+    "updatedAt": "2027-01-02T06:02:34.113Z",
     "en": {
-      "title": "Slovakia | Geography, Extremes & History — GeoTrivia Atlas",
-      "description": "Explore Slovakia's geography, from the jagged High Tatras to the 94-meter Bodrog River lowland, along with its borderland history and extremes.",
-      "intro": "Situated in the heart of Central Europe, Slovakia pairs dramatic Carpathian relief with low alluvial basins along the Hungarian border. This hub gathers documentary essays examining the country's elevation extremes, river systems, and layered settlement history.\n\nFrom alpine peaks above 2,600 meters to Slovakia's lowest terrain at Streda nad Bodrogom, each guide maps how physical geography and shifting empires shaped modern borders and local communities."
+      "title": "women-s-history — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under women-s-history.",
+      "intro": "Welcome to the women-s-history thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
     },
     "es": {
-      "title": "Eslovaquia | Geografía, extremos e historia en el Atlas",
-      "description": "Explora la geografía de Eslovaquia, desde los Altos Tatras hasta la llanura del Bodrog a 94 metros, y sus récords y enigmas históricos.",
-      "intro": "Ubicada en el corazón de Europa Central, Eslovaquia combina relieves alpinos en los Cárpatos con llanuras fluviales bajas junto a la frontera húngara. Este espacio reúne ensayos documentales sobre sus extremos geográficos y su historia.\n\nDesde cumbres de más de 2.600 metros hasta el punto más bajo del país en Streda nad Bodrogom, cada artículo analiza cómo los ríos y los imperios moldearon sus fronteras actuales."
+      "title": "women-s-history — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo women-s-history.",
+      "intro": "Bienvenido al archivo temático de women-s-history en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
     },
     "fr": {
-      "title": "Slovaquie | Géographie, extrêmes et histoire — Atlas",
-      "description": "Découvrez la géographie de la Slovaquie, des Hautes Tatras à la plaine du Bodrog à 94 mètres, ses records naturels et son histoire.",
-      "intro": "Située au cœur de l'Europe centrale, la Slovaquie associe reliefs alpins des Carpates et basses plaines alluviales le long de la frontière hongroise. Ce dossier rassemble des essais documentaires consacrés à ses extrêmes géographiques et à son histoire.\n\nDes sommets dépassant 2 600 mètres jusqu'au point le plus bas à Streda nad Bodrogom, chaque article éclaire le rôle des rivières et des empires dans la formation des frontières actuelles."
+      "title": "women-s-history — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous women-s-history.",
+      "intro": "Bienvenue dans le dossier thématique women-s-history du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
     },
     "de": {
-      "title": "Slowakei | Geografie, Extreme und Geschichte im Atlas",
-      "description": "Entdecken Sie die Geografie der Slowakei von den Gipfeln der Hohen Tatra bis zu den tiefsten Ebenen am Bodrog und ihrer bewegten Geschichte.",
-      "intro": "Die Slowakei liegt im Herzen Mitteleuropas und vereint schroffe Gebirgszüge mit flachen Flussebenen. Dieser Themenbereich bündelt fundierte geografische Reportagen und historische Analysen aus allen Regionen des Landes.\n\nVon den Granitspitzen der Hohen Tatra bis zum tiefsten Punkt in Streda nad Bodrogom auf 94 Metern zeigen unsere Beiträge, wie Flüsse, Relief und wechselnde Reiche die Landschaft bis heute prägen."
+      "title": "women-s-history — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu women-s-history.",
+      "intro": "Willkommen im Themenarchiv zu women-s-history im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
     },
     "pt": {
-      "title": "Eslováquia | Geografia, extremos e história — Atlas",
-      "description": "Explore a geografia da Eslováquia, dos Altos Tatras à planície do rio Bodrog a 94 metros, entre extremos naturais e história fronteiriça.",
-      "intro": "Situada no coração da Europa Central, a Eslováquia reúne relevo alpino nos Cárpatos e planícies fluviais baixas junto à fronteira húngara. Este espaço reúne ensaios documentais sobre seus extremos geográficos e sua história.\n\nDe picos acima de 2.600 metros ao ponto mais baixo em Streda nad Bodrogom, cada artigo mostra como rios e impérios moldaram fronteiras e comunidades locais."
+      "title": "women-s-history — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em women-s-history.",
+      "intro": "Bem-vindo ao arquivo temático de women-s-history no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
     },
     "it": {
-      "title": "Slovacchia | Geografia, estremi e storia — GeoTrivia Atlas",
-      "description": "Esplora la geografia della Slovacchia, dagli Alti Tatra alla pianura del Bodrog a 94 metri, tra estremi naturali e storia di confine.",
-      "intro": "Nel cuore dell'Europa centrale, la Slovacchia unisce i rilievi alpini dei Carpazi a basse pianure fluviali lungo il confine ungherese. Questa raccolta propone saggi documentari dedicati agli estremi geografici e alla storia del Paese.\n\nDalle vette oltre i 2.600 metri fino al punto più basso a Streda nad Bodrogom, ogni articolo racconta come fiumi e imperi abbiano plasmato i confini e le comunità locali."
+      "title": "women-s-history — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a women-s-history.",
+      "intro": "Benvenuto nell'archivio tematico di women-s-history su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
     },
     "nl": {
-      "title": "Slowakije | Geografie, extremen en geschiedenis — Atlas",
-      "description": "Ontdek de geografie van Slowakije, van de Hoge Tatra tot de laagvlakte bij de Bodrog op 94 meter hoogte, vol geschiedenis en records.",
-      "intro": "Slowakije ligt in het hart van Centraal-Europa en verbindt ruige bergketens in de Karpaten met lage riviervlakten aan de Hongaarse grens. Deze hub bundelt documentaire artikelen over hoogte-extremen, rivieren en eeuwenoude nederzettingen.\n\nVan alpiene toppen boven 2.600 meter tot het laagste punt bij Streda nad Bodrogom laten onze verhalen zien hoe natuur en rijken de moderne kaart vormden."
+      "title": "women-s-history — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over women-s-history.",
+      "intro": "Welkom in het thematische archief over women-s-history in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
     },
     "sv": {
-      "title": "Slovakien | Geografi, extremer och historia — Atlas",
-      "description": "Utforska Slovakiens geografi, från Höga Tatra till Bodrogs lågland på 94 meter, tillsammans med landets gränshistoria och rekord.",
-      "intro": "I hjärtat av Centraleuropa förenar Slovakien dramatiska Karpater med låglänta flodslätter längs den ungerska gränsen. Den här samlingen samlar dokumentära essäer om höjdextremer, vattenvägar och flerspråkig historia.\n\nFrån toppar över 2 600 meter till landets lägsta punkt i Streda nad Bodrogom visar varje artikel hur landskap och imperier format dagens gränser."
+      "title": "women-s-history — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om women-s-history.",
+      "intro": "Välkommen till temaarkivet för women-s-history i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
     },
     "tr": {
-      "title": "Slovakya | Coğrafya, Rekorlar ve Tarih — GeoTrivia Atlas",
-      "description": "Yüksek Tatra zirvelerinden 94 metredeki Bodrog ovasına kadar Slovakya'nın coğrafyasını, sınır tarihini ve doğal rekorlarını keşfedin.",
-      "intro": "Orta Avrupa'nın kalbinde yer alan Slovakya, sarp Karpat dağlarını Macaristan sınırı boyunca uzanan alçak nehir ovalarıyla birleştirir. Bu bölüm ülkenin rakım uçlarını, nehir sistemlerini ve köklü yerleşim tarihini inceleyen belgesel makaleleri bir araya getirir.\n\n2.600 metreyi aşan zirvelerden Streda nad Bodrogom'daki en alçak noktaya kadar her çalışma, coğrafyanın ve imparatorlukların modern sınırları nasıl şekillendirdiğini anlatır."
+      "title": "women-s-history — Coğrafi Arşiv ve Saha Raporları",
+      "description": "women-s-history kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas women-s-history tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
     },
     "vi": {
-      "title": "Slovakia | Geography, Extremes & History — GeoTrivia Atlas",
-      "description": "Explore Slovakia's geography, from the jagged High Tatras to the 94-meter Bodrog River lowland, along with its borderland history and extremes.",
-      "intro": "Situated in the heart of Central Europe, Slovakia pairs dramatic Carpathian relief with low alluvial basins along the Hungarian border. This hub gathers documentary essays examining the country's elevation extremes, river systems, and layered settlement history.\n\nFrom alpine peaks above 2,600 meters to Slovakia's lowest terrain at Streda nad Bodrogom, each guide maps how physical geography and shifting empires shaped modern borders and local communities."
+      "title": "women-s-history — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
+      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề women-s-history.",
+      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề women-s-history trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
     },
     "ar": {
-      "title": "سلوفاكيا | أطلس الجغرافيا والتاريخ والظواهر الطبيعية",
-      "description": "استكشف جغرافيا سلوفاكيا من قمم جبال تاترا العالية إلى أدنى سهول نهر بودروغ وقلاعها الحدودية وتاريخها العريق.",
-      "intro": "تمتد سلوفاكيا في قلب أوروبا الوسطى، وتجمع بين تضاريس جبلية شاهقة وسهول نهرية منخفضة. يضم هذا القسم تحقيقات جغرافية ومقالات تاريخية موثقة تستعرض أبرز الظواهر الطبيعية والحدودية في البلاد.\n\nمن القمم الجرانيتية في سلسلة تاترا إلى أدنى نقطة عند ستريدا ناد بودروغوم على ارتفاع 94 متراً، تكشف مقالاتنا كيف شكّلت الأنهار والجبال والإمبراطوريات المتعاقبة خريطة سلوفاكيا الحديثة."
+      "title": "women-s-history — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت women-s-history في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع women-s-history ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
     }
   },
-  "river-geography": {
-    "slug": "river-geography",
-    "name": "River Geography",
-    "category": "extremes",
-    "aiCurated": true,
-    "curatedBy": "gemini-spark",
+  "vindolanda": {
+    "slug": "vindolanda",
+    "name": "vindolanda",
+    "category": "Borders & Frontiers",
     "focusKeywords": [
-      "river geography",
-      "meander cutoffs",
-      "floodplain hydrology",
-      "European rivers"
+      "vindolanda",
+      "vindolanda geography",
+      "vindolanda world exploration",
+      "vindolanda field dispatches",
+      "Atlas vindolanda"
     ],
-    "updatedAt": "2026-12-31T05:23:53.579Z",
+    "updatedAt": "2027-01-02T06:02:34.113Z",
     "en": {
-      "title": "River Geography | Floodplains & Waterways — GeoTrivia Atlas",
-      "description": "Explore how rivers, floodplains, and engineered meander cutoffs reshape borders, farmland, and human settlements over time.",
-      "intro": "Rivers act as living corridors for trade, silt, and political boundaries. Through seasonal flooding and human engineering—such as slicing straight through looping meanders—waterways continuously redraw the ground beneath adjacent towns.\n\nThis collection examines hydrology, river regulation projects, and lowland communities built at the water's edge."
+      "title": "vindolanda — Curated Geographic Dispatches & Archive",
+      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under vindolanda.",
+      "intro": "Welcome to the vindolanda thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
     },
     "es": {
-      "title": "Geografía fluvial | Llanuras y meandros — Atlas",
-      "description": "Explora cómo los ríos, llanuras aluviales y cortes de meandros moldean fronteras, tierras agrícolas y asentamientos humanos.",
-      "intro": "Los ríos funcionan como corredores vivos de comercio, sedimentos y límites políticos. Mediante crecidas estacionales e ingeniería hidráulica, como la rectificación de meandros, el agua redibuja constantemente el terreno ribereño.\n\nEsta colección analiza proyectos de regulación fluvial, hidrología y comunidades establecidas en las tierras bajas."
+      "title": "vindolanda — Archivo Geográfico y Crónicas del Atlas",
+      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo vindolanda.",
+      "intro": "Bienvenido al archivo temático de vindolanda en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
     },
     "fr": {
-      "title": "Géographie fluviale | Plaines et méandres — Atlas",
-      "description": "Découvrez comment les fleuves, plaines alluviales et coupures de méandres façonnent frontières, cultures et villages.",
-      "intro": "Les cours d'eau agissent comme des corridors vivants pour le commerce, les sédiments et les frontières politiques. Par les crues saisonnières et l'ingénierie hydraulique, l'eau redessine sans cesse les contours des bourgs riverains.\n\nCe dossier explore l'hydrologie, les travaux de rectification fluviale et les communautés installées dans les basses terres."
+      "title": "vindolanda — Archives Géographiques et Dossiers de Terrain",
+      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous vindolanda.",
+      "intro": "Bienvenue dans le dossier thématique vindolanda du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
     },
     "de": {
-      "title": "Flussgeografie | Mäander, Ebenen und Regulierung — Atlas",
-      "description": "Erfahren Sie, wie Flüsse, Mäanderdurchstiche und Schwemmlandebenen Grenzen, Siedlungen und moderne Infrastruktur prägen.",
-      "intro": "Flüsse sind dynamische Achsen für Handel, Landwirtschaft und Staatsgrenzen. Durch Sedimentation, Hochwasser und künstliche Begradigungen verändern sie den Grundriss ganzer Dörfer und Regionen.\n\nDieser Themenbereich untersucht das Zusammenspiel von Hydrologie, Flussregulierung und historischer Landnutzung."
+      "title": "vindolanda — Geografisches Archiv & Feldberichte",
+      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu vindolanda.",
+      "intro": "Willkommen im Themenarchiv zu vindolanda im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
     },
     "pt": {
-      "title": "Geografia fluvial | Planícies e meandros — Atlas",
-      "description": "Explore como rios, planícies aluviais e cortes de meandros moldam fronteiras, lavouras e assentamentos humanos ao longo do tempo.",
-      "intro": "Os rios atuam como corredores vivos de comércio, sedimentos e fronteiras políticas. Por meio de cheias sazonais e engenharia hidráulica, a água redesenha continuamente os contornos das vilas ribeirinhas.\n\nEsta coleção reúne análises sobre hidrologia, regulação fluvial e comunidades estabelecidas nas terras baixas."
+      "title": "vindolanda — Arquivo Geográfico e Crônicas de Exploração",
+      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em vindolanda.",
+      "intro": "Bem-vindo ao arquivo temático de vindolanda no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
     },
     "it": {
-      "title": "Geografia fluviale | Pianure e meandri — Atlas",
-      "description": "Scopri come fiumi, pianure alluvionali e tagli di meandri ridisegnano confini, terreni agricoli e centri abitati nel tempo.",
-      "intro": "I fiumi fungono da corridoi vivi per commerci, sedimenti e confini politici. Attraverso piene stagionali e interventi idraulici come la rettificazione dei meandri, l'acqua modifica costantemente il profilo dei villaggi rivieraschi.\n\nQuesta sezione esplora idrologia, regolazione fluviale e comunità insediate lungo le pianure basse."
+      "title": "vindolanda — Archivio Geografico e Reportage dal Mondo",
+      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a vindolanda.",
+      "intro": "Benvenuto nell'archivio tematico di vindolanda su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
     },
     "nl": {
-      "title": "Riviergeografie | Uiterwaarden en meanders — Atlas",
-      "description": "Ontdek hoe rivieren, uiterwaarden en afgesneden meanders grenzen, landbouwgrond en dorpen door de eeuwen heen hervormen.",
-      "intro": "Rivieren vormen levende corridors voor handel, slib en staatsgrenzen. Door overstromingen en waterbouwkundige ingrepen, zoals het rechtgraven van meanders, tekent het water de kaart van oeverdorpen telkens opnieuw.\n\nDeze rubriek onderzoekt hydrologie, rivierregulatie en laaglandgemeenschappen langs het water."
+      "title": "vindolanda — Geografisch Archief & Veldkronieken",
+      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over vindolanda.",
+      "intro": "Welkom in het thematische archief over vindolanda in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
     },
     "sv": {
-      "title": "Flodgeografi | Flodslätter och meandrar — Atlas",
-      "description": "Utforska hur floder, flodslätter och uträtade meandrar formar gränser, jordbruksmark och samhällen över tid.",
-      "intro": "Floder fungerar som levande korridorer för handel, slam och politiska gränser. Genom översvämningar och ingenjörskonst som att skära av krökar ritar vattnet om kartan runt närliggande byar.\n\nDen här samlingen undersöker hydrologi, flodreglering och låglandssamhällen vid vattnets kant."
+      "title": "vindolanda — Geografiskt Arkiv & Fältrapporter",
+      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om vindolanda.",
+      "intro": "Välkommen till temaarkivet för vindolanda i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
     },
     "tr": {
-      "title": "Nehir Coğrafyası | Ovalar ve Menderesler — Atlas",
-      "description": "Nehirlerin, taşkın ovalarının ve düzeltilmiş mendereslerin sınırları, tarım arazilerini ve yerleşimleri nasıl şekillendirdiğini keşfedin.",
-      "intro": "Nehirler ticaret, alüvyon ve siyasi sınırlar için canlı koridorlar oluşturur. Mevsimsel taşkınlar ve mendereslerin kesilerek doğrultulması gibi mühendislik müdahaleleri kıyı köylerinin biçimini sürekli yeniden çizer.\n\nBu bölüm hidroloji, nehir ıslahı ve su kıyısında kurulan ova topluluklarını inceler."
+      "title": "vindolanda — Coğrafi Arşiv ve Saha Raporları",
+      "description": "vindolanda kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
+      "intro": "GeoTrivia Atlas vindolanda tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
     },
     "vi": {
-      "title": "River Geography | Floodplains & Waterways — GeoTrivia Atlas",
-      "description": "Explore how rivers, floodplains, and engineered meander cutoffs reshape borders, farmland, and human settlements over time.",
-      "intro": "Rivers act as living corridors for trade, silt, and political boundaries. Through seasonal flooding and human engineering—such as slicing straight through looping meanders—waterways continuously redraw the ground beneath adjacent towns.\n\nThis collection examines hydrology, river regulation projects, and lowland communities built at the water's edge."
+      "title": "vindolanda — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
+      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề vindolanda.",
+      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề vindolanda trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
     },
     "ar": {
-      "title": "جغرافيا الأنهار | الأحواض والسهول الفيضية — أطلس الجغرافيا",
-      "description": "اكتشف جغرافيا الأنهار والسهول الفيضية وكيف تعيد المشاريع الهندسية والمنعطفات النهرية تشكيل الحدود والقرى.",
-      "intro": "تشكّل الأنهار ممرات حية للحياة والتجارة والحدود السياسية، كما تعيد رسم اليابسة عبر الترسيب وتقويم المنعطفات. يركز هذا القسم على التفاعل الدائم بين الهيدرولوجيا والهندسة البشرية.\n\nمن أحواض الكاربات المنخفضة إلى الدلتا الكبرى، تكشف مقالاتنا كيف تحدد مجاري المياه مسارات المدن وتواريخها."
-    }
-  },
-  "armenia": {
-    "slug": "armenia",
-    "name": "armenia",
-    "category": "World Landmarks",
-    "focusKeywords": [
-      "armenia",
-      "armenia geography",
-      "armenia world exploration",
-      "armenia field dispatches",
-      "Atlas armenia"
-    ],
-    "updatedAt": "2027-01-01T03:26:48.767Z",
-    "en": {
-      "title": "armenia — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under armenia.",
-      "intro": "Welcome to the armenia thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
-    },
-    "es": {
-      "title": "armenia — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo armenia.",
-      "intro": "Bienvenido al archivo temático de armenia en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
-    },
-    "fr": {
-      "title": "armenia — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous armenia.",
-      "intro": "Bienvenue dans le dossier thématique armenia du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
-    },
-    "de": {
-      "title": "armenia — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu armenia.",
-      "intro": "Willkommen im Themenarchiv zu armenia im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
-    },
-    "pt": {
-      "title": "armenia — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em armenia.",
-      "intro": "Bem-vindo ao arquivo temático de armenia no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
-    },
-    "it": {
-      "title": "armenia — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a armenia.",
-      "intro": "Benvenuto nell'archivio tematico di armenia su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
-    },
-    "nl": {
-      "title": "armenia — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over armenia.",
-      "intro": "Welkom in het thematische archief over armenia in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
-    },
-    "sv": {
-      "title": "armenia — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om armenia.",
-      "intro": "Välkommen till temaarkivet för armenia i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
-    },
-    "tr": {
-      "title": "armenia — Coğrafi Arşiv ve Saha Raporları",
-      "description": "armenia kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas armenia tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
-    },
-    "vi": {
-      "title": "armenia — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
-      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề armenia.",
-      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề armenia trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
-    },
-    "ar": {
-      "title": "armenia — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت armenia في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع armenia ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
-    }
-  },
-  "zabel-yesayan": {
-    "slug": "zabel-yesayan",
-    "name": "zabel-yesayan",
-    "category": "World Landmarks",
-    "focusKeywords": [
-      "zabel-yesayan",
-      "zabel-yesayan geography",
-      "zabel-yesayan world exploration",
-      "zabel-yesayan field dispatches",
-      "Atlas zabel-yesayan"
-    ],
-    "updatedAt": "2027-01-01T03:26:48.767Z",
-    "en": {
-      "title": "zabel-yesayan — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under zabel-yesayan.",
-      "intro": "Welcome to the zabel-yesayan thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
-    },
-    "es": {
-      "title": "zabel-yesayan — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo zabel-yesayan.",
-      "intro": "Bienvenido al archivo temático de zabel-yesayan en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
-    },
-    "fr": {
-      "title": "zabel-yesayan — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous zabel-yesayan.",
-      "intro": "Bienvenue dans le dossier thématique zabel-yesayan du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
-    },
-    "de": {
-      "title": "zabel-yesayan — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu zabel-yesayan.",
-      "intro": "Willkommen im Themenarchiv zu zabel-yesayan im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
-    },
-    "pt": {
-      "title": "zabel-yesayan — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em zabel-yesayan.",
-      "intro": "Bem-vindo ao arquivo temático de zabel-yesayan no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
-    },
-    "it": {
-      "title": "zabel-yesayan — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a zabel-yesayan.",
-      "intro": "Benvenuto nell'archivio tematico di zabel-yesayan su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
-    },
-    "nl": {
-      "title": "zabel-yesayan — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over zabel-yesayan.",
-      "intro": "Welkom in het thematische archief over zabel-yesayan in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
-    },
-    "sv": {
-      "title": "zabel-yesayan — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om zabel-yesayan.",
-      "intro": "Välkommen till temaarkivet för zabel-yesayan i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
-    },
-    "tr": {
-      "title": "zabel-yesayan — Coğrafi Arşiv ve Saha Raporları",
-      "description": "zabel-yesayan kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas zabel-yesayan tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
-    },
-    "vi": {
-      "title": "zabel-yesayan — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
-      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề zabel-yesayan.",
-      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề zabel-yesayan trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
-    },
-    "ar": {
-      "title": "zabel-yesayan — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت zabel-yesayan في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع zabel-yesayan ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
-    }
-  },
-  "monument": {
-    "slug": "monument",
-    "name": "monument",
-    "category": "World Landmarks",
-    "focusKeywords": [
-      "monument",
-      "monument geography",
-      "monument world exploration",
-      "monument field dispatches",
-      "Atlas monument"
-    ],
-    "updatedAt": "2027-01-01T03:26:48.767Z",
-    "en": {
-      "title": "monument — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under monument.",
-      "intro": "Welcome to the monument thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
-    },
-    "es": {
-      "title": "monument — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo monument.",
-      "intro": "Bienvenido al archivo temático de monument en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
-    },
-    "fr": {
-      "title": "monument — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous monument.",
-      "intro": "Bienvenue dans le dossier thématique monument du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
-    },
-    "de": {
-      "title": "monument — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu monument.",
-      "intro": "Willkommen im Themenarchiv zu monument im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
-    },
-    "pt": {
-      "title": "monument — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em monument.",
-      "intro": "Bem-vindo ao arquivo temático de monument no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
-    },
-    "it": {
-      "title": "monument — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a monument.",
-      "intro": "Benvenuto nell'archivio tematico di monument su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
-    },
-    "nl": {
-      "title": "monument — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over monument.",
-      "intro": "Welkom in het thematische archief over monument in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
-    },
-    "sv": {
-      "title": "monument — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om monument.",
-      "intro": "Välkommen till temaarkivet för monument i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
-    },
-    "tr": {
-      "title": "monument — Coğrafi Arşiv ve Saha Raporları",
-      "description": "monument kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas monument tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
-    },
-    "vi": {
-      "title": "monument — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
-      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề monument.",
-      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề monument trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
-    },
-    "ar": {
-      "title": "monument — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت monument في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع monument ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
-    }
-  },
-  "diaspora": {
-    "slug": "diaspora",
-    "name": "diaspora",
-    "category": "World Landmarks",
-    "focusKeywords": [
-      "diaspora",
-      "diaspora geography",
-      "diaspora world exploration",
-      "diaspora field dispatches",
-      "Atlas diaspora"
-    ],
-    "updatedAt": "2027-01-01T03:26:48.767Z",
-    "en": {
-      "title": "diaspora — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under diaspora.",
-      "intro": "Welcome to the diaspora thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
-    },
-    "es": {
-      "title": "diaspora — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo diaspora.",
-      "intro": "Bienvenido al archivo temático de diaspora en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
-    },
-    "fr": {
-      "title": "diaspora — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous diaspora.",
-      "intro": "Bienvenue dans le dossier thématique diaspora du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
-    },
-    "de": {
-      "title": "diaspora — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu diaspora.",
-      "intro": "Willkommen im Themenarchiv zu diaspora im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
-    },
-    "pt": {
-      "title": "diaspora — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em diaspora.",
-      "intro": "Bem-vindo ao arquivo temático de diaspora no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
-    },
-    "it": {
-      "title": "diaspora — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a diaspora.",
-      "intro": "Benvenuto nell'archivio tematico di diaspora su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
-    },
-    "nl": {
-      "title": "diaspora — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over diaspora.",
-      "intro": "Welkom in het thematische archief over diaspora in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
-    },
-    "sv": {
-      "title": "diaspora — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om diaspora.",
-      "intro": "Välkommen till temaarkivet för diaspora i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
-    },
-    "tr": {
-      "title": "diaspora — Coğrafi Arşiv ve Saha Raporları",
-      "description": "diaspora kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas diaspora tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
-    },
-    "vi": {
-      "title": "diaspora — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
-      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề diaspora.",
-      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề diaspora trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
-    },
-    "ar": {
-      "title": "diaspora — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت diaspora في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع diaspora ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
-    }
-  },
-  "paradoxes": {
-    "slug": "paradoxes",
-    "name": "paradoxes",
-    "category": "Geographic Paradoxes",
-    "focusKeywords": [
-      "paradoxes",
-      "paradoxes geography",
-      "paradoxes world exploration",
-      "paradoxes field dispatches",
-      "Atlas paradoxes"
-    ],
-    "updatedAt": "2027-01-02T02:26:45.876Z",
-    "en": {
-      "title": "paradoxes — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under paradoxes.",
-      "intro": "Welcome to the paradoxes thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
-    },
-    "es": {
-      "title": "paradoxes — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo paradoxes.",
-      "intro": "Bienvenido al archivo temático de paradoxes en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
-    },
-    "fr": {
-      "title": "paradoxes — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous paradoxes.",
-      "intro": "Bienvenue dans le dossier thématique paradoxes du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
-    },
-    "de": {
-      "title": "paradoxes — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu paradoxes.",
-      "intro": "Willkommen im Themenarchiv zu paradoxes im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
-    },
-    "pt": {
-      "title": "paradoxes — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em paradoxes.",
-      "intro": "Bem-vindo ao arquivo temático de paradoxes no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
-    },
-    "it": {
-      "title": "paradoxes — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a paradoxes.",
-      "intro": "Benvenuto nell'archivio tematico di paradoxes su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
-    },
-    "nl": {
-      "title": "paradoxes — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over paradoxes.",
-      "intro": "Welkom in het thematische archief over paradoxes in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
-    },
-    "sv": {
-      "title": "paradoxes — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om paradoxes.",
-      "intro": "Välkommen till temaarkivet för paradoxes i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
-    },
-    "tr": {
-      "title": "paradoxes — Coğrafi Arşiv ve Saha Raporları",
-      "description": "paradoxes kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas paradoxes tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
-    },
-    "vi": {
-      "title": "paradoxes — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
-      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề paradoxes.",
-      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề paradoxes trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
-    },
-    "ar": {
-      "title": "paradoxes — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت paradoxes في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع paradoxes ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
-    }
-  },
-  "soviet-union": {
-    "slug": "soviet-union",
-    "name": "soviet-union",
-    "category": "Geographic Paradoxes",
-    "focusKeywords": [
-      "soviet-union",
-      "soviet-union geography",
-      "soviet-union world exploration",
-      "soviet-union field dispatches",
-      "Atlas soviet-union"
-    ],
-    "updatedAt": "2027-01-02T02:26:45.876Z",
-    "en": {
-      "title": "soviet-union — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under soviet-union.",
-      "intro": "Welcome to the soviet-union thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
-    },
-    "es": {
-      "title": "soviet-union — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo soviet-union.",
-      "intro": "Bienvenido al archivo temático de soviet-union en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
-    },
-    "fr": {
-      "title": "soviet-union — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous soviet-union.",
-      "intro": "Bienvenue dans le dossier thématique soviet-union du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
-    },
-    "de": {
-      "title": "soviet-union — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu soviet-union.",
-      "intro": "Willkommen im Themenarchiv zu soviet-union im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
-    },
-    "pt": {
-      "title": "soviet-union — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em soviet-union.",
-      "intro": "Bem-vindo ao arquivo temático de soviet-union no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
-    },
-    "it": {
-      "title": "soviet-union — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a soviet-union.",
-      "intro": "Benvenuto nell'archivio tematico di soviet-union su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
-    },
-    "nl": {
-      "title": "soviet-union — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over soviet-union.",
-      "intro": "Welkom in het thematische archief over soviet-union in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
-    },
-    "sv": {
-      "title": "soviet-union — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om soviet-union.",
-      "intro": "Välkommen till temaarkivet för soviet-union i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
-    },
-    "tr": {
-      "title": "soviet-union — Coğrafi Arşiv ve Saha Raporları",
-      "description": "soviet-union kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas soviet-union tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
-    },
-    "vi": {
-      "title": "soviet-union — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
-      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề soviet-union.",
-      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề soviet-union trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
-    },
-    "ar": {
-      "title": "soviet-union — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت soviet-union في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع soviet-union ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
-    }
-  },
-  "ukraine": {
-    "slug": "ukraine",
-    "name": "ukraine",
-    "category": "Geographic Paradoxes",
-    "focusKeywords": [
-      "ukraine",
-      "ukraine geography",
-      "ukraine world exploration",
-      "ukraine field dispatches",
-      "Atlas ukraine"
-    ],
-    "updatedAt": "2027-01-02T02:26:45.876Z",
-    "en": {
-      "title": "ukraine — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under ukraine.",
-      "intro": "Welcome to the ukraine thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
-    },
-    "es": {
-      "title": "ukraine — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo ukraine.",
-      "intro": "Bienvenido al archivo temático de ukraine en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
-    },
-    "fr": {
-      "title": "ukraine — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous ukraine.",
-      "intro": "Bienvenue dans le dossier thématique ukraine du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
-    },
-    "de": {
-      "title": "ukraine — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu ukraine.",
-      "intro": "Willkommen im Themenarchiv zu ukraine im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
-    },
-    "pt": {
-      "title": "ukraine — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em ukraine.",
-      "intro": "Bem-vindo ao arquivo temático de ukraine no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
-    },
-    "it": {
-      "title": "ukraine — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a ukraine.",
-      "intro": "Benvenuto nell'archivio tematico di ukraine su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
-    },
-    "nl": {
-      "title": "ukraine — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over ukraine.",
-      "intro": "Welkom in het thematische archief over ukraine in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
-    },
-    "sv": {
-      "title": "ukraine — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om ukraine.",
-      "intro": "Välkommen till temaarkivet för ukraine i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
-    },
-    "tr": {
-      "title": "ukraine — Coğrafi Arşiv ve Saha Raporları",
-      "description": "ukraine kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas ukraine tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
-    },
-    "vi": {
-      "title": "ukraine — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
-      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề ukraine.",
-      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề ukraine trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
-    },
-    "ar": {
-      "title": "ukraine — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت ukraine في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع ukraine ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
-    }
-  },
-  "world-war-2": {
-    "slug": "world-war-2",
-    "name": "world-war-2",
-    "category": "Geographic Paradoxes",
-    "focusKeywords": [
-      "world-war-2",
-      "world-war-2 geography",
-      "world-war-2 world exploration",
-      "world-war-2 field dispatches",
-      "Atlas world-war-2"
-    ],
-    "updatedAt": "2027-01-02T02:26:45.876Z",
-    "en": {
-      "title": "world-war-2 — Curated Geographic Dispatches & Archive",
-      "description": "Explore verified geographic field notes, investigative dispatches, and world exploration dossiers classified under world-war-2.",
-      "intro": "Welcome to the world-war-2 thematic archive in the GeoTrivia Atlas. From physical geography to historical significance, explore verified editorial dispatches, verified fieldwork, and global landmarks classified under this topic."
-    },
-    "es": {
-      "title": "world-war-2 — Archivo Geográfico y Crónicas del Atlas",
-      "description": "Explore crónicas de campo, notas geográficas verificadas y expediciones mundiales clasificadas bajo world-war-2.",
-      "intro": "Bienvenido al archivo temático de world-war-2 en el GeoTrivia Atlas. Descubra crónicas editoriales verificadas, análisis cartográficos y monumentos mundiales vinculados a esta temática."
-    },
-    "fr": {
-      "title": "world-war-2 — Archives Géographiques et Dossiers de Terrain",
-      "description": "Découvrez les notes de terrain, analyses géopolitiques et chroniques d'exploration mondiale classées sous world-war-2.",
-      "intro": "Bienvenue dans le dossier thématique world-war-2 du GeoTrivia Atlas. Explorez des récits de voyage vérifiés, des analyses géographiques et le patrimoine planétaire associé à ce sujet."
-    },
-    "de": {
-      "title": "world-war-2 — Geografisches Archiv & Feldberichte",
-      "description": "Erkunden Sie verifizierte geografische Feldnotizen, Analysen und globale Entdeckungsdossiers zu world-war-2.",
-      "intro": "Willkommen im Themenarchiv zu world-war-2 im GeoTrivia Atlas. Entdecken Sie fundierte redaktionelle Berichte, kartografische Besonderheiten und Welterbestätten rund um dieses Thema."
-    },
-    "pt": {
-      "title": "world-war-2 — Arquivo Geográfico e Crônicas de Exploração",
-      "description": "Explore notas de campo geográficas, dossiês investigativos e expedições planetárias catalogadas em world-war-2.",
-      "intro": "Bem-vindo ao arquivo temático de world-war-2 no GeoTrivia Atlas. Conheça análises editoriais verificadas, cartografia e maravilhas do mundo ligadas a esta categoria."
-    },
-    "it": {
-      "title": "world-war-2 — Archivio Geografico e Reportage dal Mondo",
-      "description": "Esplora reportage geografici, note di spedizione verificate e dossier sul patrimonio mondiale dedicati a world-war-2.",
-      "intro": "Benvenuto nell'archivio tematico di world-war-2 su GeoTrivia Atlas. Approfondisci ricerche editoriali, enigmi cartografici e monumenti storici classificati sotto questa voce."
-    },
-    "nl": {
-      "title": "world-war-2 — Geografisch Archief & Veldkronieken",
-      "description": "Verken geverifieerde geografische veldnotities, reisverslagen en werelderfgoeddossiers over world-war-2.",
-      "intro": "Welkom in het thematische archief over world-war-2 in de GeoTrivia Atlas. Ontdek diepgaande journalistieke verhalen, cartografische wonderen en historische mijlpalen."
-    },
-    "sv": {
-      "title": "world-war-2 — Geografiskt Arkiv & Fältrapporter",
-      "description": "Utforska verifierade geografiska fältrapporter, kartografiska analyser och globala expeditioner om world-war-2.",
-      "intro": "Välkommen till temaarkivet för world-war-2 i GeoTrivia Atlas. Ta del av verifierade redaktionella artiklar och historiska platser klassificerade under detta ämne."
-    },
-    "tr": {
-      "title": "world-war-2 — Coğrafi Arşiv ve Saha Raporları",
-      "description": "world-war-2 kapsamında derlenmiş doğrulanmış coğrafi saha notlarını, araştırma dosyalarını ve dünya keşiflerini inceleyin.",
-      "intro": "GeoTrivia Atlas world-war-2 tematik arşivine hoş geldiniz. Coğrafi keşiflerden tarihi miraslara kadar bu başlık altındaki tüm doğrulanmış saha raporlarını keşfedin."
-    },
-    "vi": {
-      "title": "world-war-2 — Kho Lưu Trữ Địa Lý & Ký Sự Thực Địa",
-      "description": "Khám phá các ghi chép thực địa, hồ sơ phân tích chuyên sâu và di sản thế giới được xác minh về chủ đề world-war-2.",
-      "intro": "Chào mừng bạn đến với kho lưu trữ chuyên đề world-war-2 trên GeoTrivia Atlas. Tìm hiểu những bài viết biên tập được kiểm chứng, kỳ quan bản đồ học và cột mốc lịch sử xoay quanh chủ đề này."
-    },
-    "ar": {
-      "title": "world-war-2 — الأرشيف الجغرافي والتقارير الاستكشافية",
-      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت world-war-2 في أطلس جيو تريفيا.",
-      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع world-war-2 ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
+      "title": "vindolanda — الأرشيف الجغرافي والتقارير الاستكشافية",
+      "description": "استكشف التقارير الجغرافية الميدانية الموثقة والتحليلات الاستكشافية المصنفة تحت vindolanda في أطلس جيو تريفيا.",
+      "intro": "مرحبًا بكم في الأرشيف الميداني لموضوع vindolanda ضمن أطلس جيو تريفيا. اكتشف مقالات استكشافية متعمقة وأسرار جغرافية موثقة حول هذا الموضوع."
     }
   }
 }
